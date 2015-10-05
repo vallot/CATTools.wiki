@@ -41,6 +41,7 @@ List of data sets produced can be found in
 
 ### 2015 September v7-4-1 RunIISpring15DR74-Asympt25ns Production
 Production settings.
+ * [Google Spreadsheet for v7-4-1](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=212761185)
 
 ```bash
 scram p -n cat74 CMSSW CMSSW_7_4_7_patch2
