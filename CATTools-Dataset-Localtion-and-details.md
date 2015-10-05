@@ -1,10 +1,8 @@
-Sample information
-   * [Google Spreadsheet for Dataset information](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=212761185)
-
 ## Campaigns
 ### 2015 September v7-4-2
 2015 September v7-4-2 RunIISpring15DR74-Asympt25ns Production settings.
-
+Full sample information can be found in the google spreadsheet
+ * [Google Spreadsheet for v7-4-2](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=398123591)
 ```bash
 scram p -n cattools CMSSW CMSSW_7_4_12_patch4
 cd cattools/src
@@ -40,9 +38,6 @@ Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
 List of data sets produced can be found in 
  * [prod_RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9.txt](https://github.com/vallot/CATTools/blob/v7-4-2/CatProducer/prod/MC/prod_RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9.txt)
  * [prod_Run2015-25ns-v1.txt](https://github.com/vallot/CATTools/blob/v7-4-2/CatProducer/prod/RD/prod_Run2015-25ns-v1.txt)
-
-Full sample information can be found in the google spreadsheet
-https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=398123591
 
 ### 2015 September v7-4-1 RunIISpring15DR74-Asympt25ns Production
 Production settings.
