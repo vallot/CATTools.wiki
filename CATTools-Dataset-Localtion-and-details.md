@@ -38,8 +38,8 @@ cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
 
 Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
 List of data sets produced can be found in 
-[prod_RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9.txt](https://github.com/vallot/CATTools/blob/v7-4-2/CatProducer/prod/MC/prod_RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9.txt)
-[prod_Run2015-25ns-v1.txt](https://github.com/vallot/CATTools/blob/v7-4-2/CatProducer/prod/RD/prod_Run2015-25ns-v1.txt)
+ * [prod_RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9.txt](https://github.com/vallot/CATTools/blob/v7-4-2/CatProducer/prod/MC/prod_RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9.txt)
+ * [prod_Run2015-25ns-v1.txt](https://github.com/vallot/CATTools/blob/v7-4-2/CatProducer/prod/RD/prod_Run2015-25ns-v1.txt)
 
 Full sample information can be found in the google spreadsheet
 https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=398123591
