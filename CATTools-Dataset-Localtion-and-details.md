@@ -34,7 +34,6 @@ cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
 
 ./submitCrab3.py -n v7-4-2 -i MC/prod_RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9.txt -g 74X_mcRun2_asymptotic_v2 -s
 ./submitCrab3.py -n v7-4-2 -i RD/prod_Run2015-25ns-v1.txt  -g 74X_dataRun2_v2 -s
-%ENDCODE%
 ```
 
 Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
