@@ -1,5 +1,5 @@
 ## Campaigns
-### 2015 September v7-4-3
+### 2015 October v7-4-3
 2015 September v7-4-3 RunIISpring15DR74-Asympt25ns Production settings.
 Full sample information can be found in the google spreadsheet
  * [Google Spreadsheet for v7-4-3](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=512197961)
