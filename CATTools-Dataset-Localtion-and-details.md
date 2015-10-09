@@ -10,6 +10,7 @@ cmsenv
 
 git-cms-init
 git cms-merge-topic vallot:cat75x # includes jhgoh:PseudoTop and 11559
+git cms-addpkg RecoEgamma/ElectronIdentification
 git cms-addpkg RecoMET/METPUSubtraction
 git clone https://github.com/cms-jet/JetToolbox.git JMEAnalysis/JetToolbox -b jetToolbox_74X
 git clone https://github.com/rfriese/RecoMET-METPUSubtraction RecoMET/METPUSubtraction/data -b 74X-13TeV-50nsData-September2015
