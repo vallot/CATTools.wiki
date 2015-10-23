@@ -11,7 +11,7 @@ git cms-addpkg RecoMET/METPUSubtraction
 git clone https://github.com/rfriese/RecoMET-METPUSubtraction RecoMET/METPUSubtraction/data -b 74X-13TeV-50nsData-September2015
 rm -rf RecoMET/METPUSubtraction/data/.git
 
-git clone git@github.com:jshlee/CATTools.git
+git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git submodule init
 git submodule update
