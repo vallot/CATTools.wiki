@@ -22,9 +22,9 @@ scram setup lhapdf
 scram b -j 20
 cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
 
-./submitCrab3.py -n v7-4-4 -i MC/prod_MCRUN2_74_V9-25ns-RunIISpring15MiniAODv2.txt -g 74X_mcRun2_asymptotic_v2
-./submitCrab3.py -n v7-4-4 -i MC/prod_MCRUN2_74_V9-25ns-RunIISpring15MiniAODv2-qcd.txt -g 74X_mcRun2_asymptotic_v2
-./submitCrab3.py -n v7-4-4 -i RD/prod_Run2015-25ns-RunIISpring15MiniAODv2.txt  -g 74X_dataRun2_reMiniAOD_v0 -l LumiMask/Cert_246908-258750_13TeV_PromptReco_Collisions15_25ns_JSON.txt
+./submitCrab3.py -n v7-4-4 -i MC/prod_MCRUN2_74_V9-25ns-RunIISpring15MiniAODv2.txt -g 74X_mcRun2_asymptotic_v2 -s
+./submitCrab3.py -n v7-4-4 -i MC/prod_MCRUN2_74_V9-25ns-RunIISpring15MiniAODv2-qcd.txt -g 74X_mcRun2_asymptotic_v2 -s
+./submitCrab3.py -n v7-4-4 -i RD/prod_Run2015-25ns-RunIISpring15MiniAODv2.txt  -g 74X_dataRun2_reMiniAOD_v0 -l LumiMask/Cert_246908-258750_13TeV_PromptReco_Collisions15_25ns_JSON.txt -s
 ```
 
 Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
