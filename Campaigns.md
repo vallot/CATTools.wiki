@@ -1,3 +1,34 @@
+### 2015 October v7-4-4
+2015 September v7-4-4 RunIISpring15DR74-Asympt25ns Production settings.
+Full sample information can be found in the google spreadsheet
+ * [Google Spreadsheet for v7-4-4](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=512197961)
+```bash
+scram p -n cattools CMSSW CMSSW_7_4_15
+cd cattools/src
+cmsenv
+git cms-merge-topic vallot:cat75x
+git cms-addpkg RecoMET/METPUSubtraction
+git clone https://github.com/rfriese/RecoMET-METPUSubtraction RecoMET/METPUSubtraction/data -b 74X-13TeV-50nsData-September2015
+rm -rf RecoMET/METPUSubtraction/data/.git
+
+git clone git@github.com:jshlee/CATTools.git
+cd CATTools
+git submodule init
+git submodule update
+git checkout -b prod v7-4-4
+
+cd $CMSSW_BASE/src
+scram setup lhapdf
+scram b -j 20
+cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
+
+./submitCrab3.py -n v7-4-4 -i MC/prod_MCRUN2_74_V9-25ns-RunIISpring15MiniAODv2.txt -g 74X_mcRun2_asymptotic_v2
+./submitCrab3.py -n v7-4-4 -i MC/prod_MCRUN2_74_V9-25ns-RunIISpring15MiniAODv2-qcd.txt -g 74X_mcRun2_asymptotic_v2
+./submitCrab3.py -n v7-4-4 -i RD/prod_Run2015-25ns-RunIISpring15MiniAODv2.txt  -g 74X_dataRun2_reMiniAOD_v0 -l LumiMask/Cert_246908-258750_13TeV_PromptReco_Collisions15_25ns_JSON.txt
+```
+
+Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
+
 ### 2015 October v7-4-3
 2015 September v7-4-3 RunIISpring15DR74-Asympt25ns Production settings.
 Full sample information can be found in the google spreadsheet
