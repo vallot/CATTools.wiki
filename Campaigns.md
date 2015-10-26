@@ -1,7 +1,7 @@
 ### 2015 October v7-4-4
 2015 September v7-4-4 RunIISpring15DR74-Asympt25ns Production settings.
 Full sample information can be found in the google spreadsheet
- * [Google Spreadsheet for v7-4-4](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=512197961)
+ * [Google Spreadsheet for v7-4-4](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1038794205)
 ```bash
 scram p -n cattools CMSSW CMSSW_7_4_15
 cd cattools/src
