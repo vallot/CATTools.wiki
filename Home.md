@@ -1,5 +1,9 @@
 Welcome to the CATTools wiki!
 
+How to do [[https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections][Lumi-Block-Selections]]
+
+How to do [[https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting][PileUp-ReWeighting]]
+
 ### 2015 November v7-4-5
 2015 September v7-4-5 RunIISpring15DR74-Asympt25ns Production settings.
 Full sample information can be found in the google spreadsheet
