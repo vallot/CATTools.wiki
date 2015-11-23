@@ -1,11 +1,11 @@
 Welcome to the CATTools wiki!
 
-How to do [[https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections][Lumi-Block-Selections]]
-
-How to do [[https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting][PileUp-ReWeighting]]
+How to do [Lumi-Block-Selections](https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections)
+How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 
 ### 2015 November v7-4-5
 2015 September v7-4-5 RunIISpring15DR74-Asympt25ns Production settings.
+JEC Summer15_25nsV6
 Full sample information can be found in the google spreadsheet
  * [Google Spreadsheet for v7-4-5](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=519625370)
 ```bash
