@@ -32,6 +32,7 @@ scram setup lhapdf
 scram b -j 20
 cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
 
+catGetDatasetInfo v7-4-6
 submitCrab3.py -n v7-4-6 -b 1 -s
 submitCrab3.py -n v7-4-6 -b 2 -s
 
