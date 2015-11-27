@@ -3,6 +3,42 @@ Welcome to the CATTools wiki!
 * How to do [Lumi-Block-Selections](https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections)
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 
+### 2015 November v7-4-6
+2015 September v7-4-6 RunIISpring15DR74-Asympt25ns Production settings.
+
+ * JEC Summer15_25nsV6
+ * Cert_246908-260627_13TeV_PromptReco_Collisions15_25ns_JSON.txt
+ * Cert_246908-260627_13TeV_PromptReco_Collisions15_25ns_JSON_Silver.txt
+
+Full sample information can be found in the google spreadsheet
+ * [Google Spreadsheet for v7-4-6](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1087889200)
+```bash
+scram p -n cattools CMSSW CMSSW_7_4_15
+cd cattools/src
+cmsenv
+git cms-merge-topic vallot:cat75x
+git cms-addpkg RecoMET/METPUSubtraction
+git clone https://github.com/rfriese/RecoMET-METPUSubtraction RecoMET/METPUSubtraction/data -b 74X-13TeV-50nsData-September2015
+rm -rf RecoMET/METPUSubtraction/data/.git
+
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git submodule init
+git submodule update
+git checkout -b prod v7-4-6
+
+cd $CMSSW_BASE/src
+scram setup lhapdf
+scram b -j 20
+cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
+
+submitCrab3.py -n v7-4-6 -b 1 -s
+submitCrab3.py -n v7-4-6 -b 2 -s
+
+```
+Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
+
+
 ### 2015 November v7-4-5
 2015 September v7-4-5 RunIISpring15DR74-Asympt25ns Production settings.
 
