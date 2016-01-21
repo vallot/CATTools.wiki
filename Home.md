@@ -2,6 +2,34 @@ Welcome to the CATTools wiki!
 
 * How to do [Lumi-Block-Selections](https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections)
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
+### 2016 January v7-6-1
+
+Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-1/CatProducer/python/catDefinitions_cfi.py)
+
+
+Full sample information can be found in the google spreadsheet
+ * [Google Spreadsheet for v7-6-1](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1617837617)
+```bash
+
+scram p -n cattools CMSSW CMSSW_7_6_3_patch2
+cd cattools/src
+cmsenv
+git-cms-init
+
+git checkout -b prod v7-6-1
+
+cd $CMSSW_BASE/src
+scram setup lhapdf
+scram b -j 20
+cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
+
+catGetDatasetInfo v7-6-1
+submitCrab3.py -n v7-6-1 -b 1 -s
+submitCrab3.py -n v7-6-1 -b 2 -s
+
+```
+Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
+
 
 ### 2015 November v7-4-6
 2015 September v7-4-6 RunIISpring15DR74-Asympt25ns Production settings.
