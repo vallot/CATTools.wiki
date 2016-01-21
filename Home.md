@@ -16,7 +16,10 @@ scram p -n cattools CMSSW CMSSW_7_6_3_patch2
 cd cattools/src
 cmsenv
 git-cms-init
-
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git submodule init
+git submodule update
 git checkout -b prod v7-6-1
 
 cd $CMSSW_BASE/src
