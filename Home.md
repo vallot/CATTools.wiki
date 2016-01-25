@@ -15,7 +15,7 @@ Full sample information can be found in the google spreadsheet
 scram p -n cattools CMSSW CMSSW_7_6_3_patch2
 cd cattools/src
 cmsenv
-git-cms-init
+git cms-merge-topic vallot:cat76x
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git submodule init
@@ -28,8 +28,7 @@ scram b -j 20
 cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
 
 catGetDatasetInfo v7-6-1
-submitCrab3.py -n v7-6-1 -b 1 -s
-submitCrab3.py -n v7-6-1 -b 2 -s
+submitCrab3.py -n v7-6-1 -s
 
 ```
 Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
