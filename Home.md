@@ -3,6 +3,44 @@ Welcome to the CATTools wiki!
 * How to do [Lumi-Block-Selections](https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections)
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 
+### 2016 February v7-6-2
+
+Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-2/CatProducer/python/catDefinitions_cfi.py)
+
+
+Full sample information can be found in the google spreadsheet
+ * [Google Spreadsheet for v7-6-2](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1966334211)
+```bash
+
+scram p -n cattools CMSSW CMSSW_7_6_3_patch2
+cd cattools/src
+cmsenv
+git cms-merge-topic vallot:cat76x
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git submodule init
+git submodule update
+git checkout -b prod v7-6-2
+
+cd $CMSSW_BASE/src
+scram setup lhapdf
+scram b -j 20
+cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
+
+catGetDatasetInfo v7-6-2
+submitCrab3.py -n v7-6-2 -s
+
+```
+Samples are stored in KISTI, in the usual /store/group/CAT/ directory.
+
+Issues!
+no metNoHF, so met cannot be used with silver JSON
+
+fixes
+- genWeights are not handled correct way and every weights are moved to "otherweights" collection. to be fixed
+- PseudoTopProducer is updated
+- electron momentum smearing applied
+
 ### 2016 January v7-6-1
 
 Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-1/CatProducer/python/catDefinitions_cfi.py)
