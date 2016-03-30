@@ -8,6 +8,7 @@
 2. catGetDatasetInfo 스크립트 수정해서 새로운 탭의 gid 추가
     * 페이지를 열었을 때 주소창 마지막 부분에 gid=12345678 식으로 되어 있을 때 숫자를 가져와서 catGetDatasetInfo 스크립트 상단의 dict에 추가해 주면 됩니다.
 3. 수정된 catGetDatasetInfo 스크립트를 실행해 dataset json파일 가져오기
+
 ## 2. crab job submit
 ᇂ1. crabSubmit 스크립트로 잡 생성 및 submit.
 2. 제대로 완료 될 때까지 crab status로 체크하고 실패하는 경우 resubmit
@@ -16,6 +17,7 @@
   * MC는 일부 실패해도 괜찮지만 될 수 있는 한 많이 처리되도록 한다
 3. Real data에서는 crab report 명령어로 processedLumis json파일 생성
 4. /xrootd/store/group/CAT 아래 각각 디렉토리에 processed lumi json파일 포함 도움이 될 만한 파일들 복사하기
+
 ## 3. 데이터 검증 및 정보입력
 1. google doc에 성공한 데이터들의 LFN입력 (/store/group/CAT으로 시작. 마지막 /0000/catTuple_*.root는 빼고 입력)
 2. 다시 catGetDatasetInfo를 실행해 업데이트 된 테이블을 가져오고 파일 리스트 생성
@@ -23,7 +25,8 @@
   * `for i in dataset_*.txt; do cat $i | grep -v '^#' | xargs -P20 -n1 edmFileUtil | grep events | awk '{x+=$6}END{print "'$i' " x}'; done`
   * 모든 파일을 열어 정보를 읽어 합치기 때문에 매우 오래 걸립니다.
   * 각 dataset의 event수를 입력하고 해당 셀의 색깔을 reset합니다.
-4. 데이터셋의 luminosity계산하기
+
+## 4. 데이터셋의 luminosity계산하기
   * `brilcalc lumi --normtag /afs/cern.ch/user/l/lumipro/public/normtag_file/OfflineNormtagV2.json -i processedLumis.json -b stable -u /pb`
   * PdmV 홈페이지나 lumi group의 hypernews를 찾아가서 가장 최신 버젼의 normtag를 사용해야 합니다. (잘못 사용하면 luminosity값의 차이가 많이 발생함)
   * 간이로는 input json파일을 넣어서 계산할 수 있으나 실제 process 된 데이터의 정확한 lumi를 데이터셋 별로 계산하려면 processedlumis파일이 필요함
