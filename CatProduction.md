@@ -29,4 +29,4 @@
   * `brilcalc lumi --normtag /afs/cern.ch/user/l/lumipro/public/normtag_file/OfflineNormtagV2.json -i processedLumis.json -b stable -u /pb`
   * PdmV 홈페이지나 lumi group의 hypernews를 찾아가서 가장 최신 버젼의 normtag를 사용해야 합니다. (잘못 사용하면 luminosity값의 차이가 많이 발생함)
   * 간이로는 input json파일을 넣어서 계산할 수 있으나 실제 process 된 데이터의 정확한 lumi를 데이터셋 별로 계산하려면 processedlumis파일이 필요함
-    * real data의 luminosity 열에 값을 입력하고 해당 셀의 색깔을 reset합니다.
+  * real data의 luminosity 열에 값을 입력하고 해당 셀의 색깔을 reset합니다.
