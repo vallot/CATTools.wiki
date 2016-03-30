@@ -24,6 +24,7 @@
 3. process된 이벤트 수 계산
   * `for i in dataset_*.txt; do cat $i | grep -v '^#' | xargs -P20 -n1 edmFileUtil | grep events | awk '{x+=$6}END{print "'$i' " x}'; done`
   * 모든 파일을 열어 정보를 읽어 합치기 때문에 매우 오래 걸립니다.
+  * 깨진 파일이 있으면 기록 해 놓고 해당 dataset_*.txt 파일을 수정해 해당 파일을 주석 처리 해 둡니다.
   * 각 dataset의 event수를 입력하고 해당 셀의 색깔을 reset합니다.
 4. 데이터셋의 luminosity계산하기
   * `brilcalc lumi --normtag /afs/cern.ch/user/l/lumipro/public/normtag_file/OfflineNormtagV2.json -i processedLumis.json -b stable -u /pb`
