@@ -11,13 +11,13 @@
 3. 수정된 catGetDatasetInfo 스크립트를 실행해 dataset json파일 가져오기
 
 ## 2. crab job submit
-  1. crabSubmit 스크립트로 잡 생성 및 submit
-  2. 제대로 완료 될 때까지 crab status로 체크하고 실패하는 경우 resubmit
-    * 경우에 따라서는 1주일 이상 걸립니다.
-    * Real data는 100%완료해야 함
-    * MC는 일부 실패해도 괜찮지만 될 수 있는 한 많이 처리되도록 한다
-  3. Real data에서는 crab report 명령어로 processedLumis json파일 생성
-  4. /xrootd/store/group/CAT 아래 각각 디렉토리에 processed lumi json파일 포함 도움이 될 만한 파일들 복사하기
+1. crabSubmit 스크립트로 잡 생성 및 submit
+2. 제대로 완료 될 때까지 crab status로 체크하고 실패하는 경우 resubmit
+  * 경우에 따라서는 1주일 이상 걸립니다.
+  * Real data는 100%완료해야 함
+  * MC는 일부 실패해도 괜찮지만 될 수 있는 한 많이 처리되도록 한다
+3. Real data에서는 crab report 명령어로 processedLumis json파일 생성
+4. /xrootd/store/group/CAT 아래 각각 디렉토리에 processed lumi json파일 포함 도움이 될 만한 파일들 복사하기
 
 ## 3. 데이터 검증 및 정보입력
 1. google doc에 성공한 데이터들의 LFN입력 (/store/group/CAT으로 시작. 마지막 /0000/catTuple_*.root는 빼고 입력)
