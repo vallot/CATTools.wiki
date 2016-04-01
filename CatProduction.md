@@ -7,7 +7,7 @@
   * 가장 마지막 prod에 사용된 탭을 복사 해 쓰면 편리합니다.
   * 완료 이전에 일반 유저가 사용하는 것을 방지하기 위해 셀 전체 색을 빨간색으로 바꿔 두고 시작합시다. 
 2. catGetDatasetInfo 스크립트 수정해서 새로운 탭의 gid 추가
-    * 페이지를 열었을 때 주소창 마지막 부분에 gid=12345678 식으로 되어 있을 때 숫자를 가져와서 catGetDatasetInfo 스크립트 상단의 dict에 추가해 주면 됩니다.
+    * 페이지를 열었을 때 주소창 마지막 부분에 gid=12345678 식으로 되어 있을 때 숫자를 가져와서 catGetDatasetInfo 스크립트 상단의 dict에 추가해 주면 됩니다. [catGetDatasetInfo#L16](https://github.com/vallot/CATTools/blob/cat76x/CatAnalyzer/scripts/catGetDatasetInfo#L16)
 3. 수정된 catGetDatasetInfo 스크립트를 실행해 dataset json파일 가져오기
 
 ## 2. crab job submit
