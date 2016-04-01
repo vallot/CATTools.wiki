@@ -2,6 +2,7 @@
 기본 순서는 다음과 같습니다.
 
 ## 1. Job submit 준비
+
 1. [google doc](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit)에 dummy 샘플 리스트 생성
   * 가장 마지막 prod에 사용된 탭을 복사 해 쓰면 편리합니다.
   * 완료 이전에 일반 유저가 사용하는 것을 방지하기 위해 셀 전체 색을 빨간색으로 바꿔 두고 시작합시다. 
@@ -10,6 +11,7 @@
 3. 수정된 catGetDatasetInfo 스크립트를 실행해 dataset json파일 가져오기
 
 ## 2. crab job submit
+
 ᇂ1. crabSubmit 스크립트로 잡 생성 및 submit.
 2. 제대로 완료 될 때까지 crab status로 체크하고 실패하는 경우 resubmit
   * 경우에 따라서는 1주일 이상 걸립니다.
