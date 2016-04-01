@@ -34,6 +34,19 @@ Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt```
   * PdmV 홈페이지나 lumi group의 hypernews를 찾아가서 가장 최신 버젼의 normtag를 사용해야 합니다. (잘못 사용하면 luminosity값의 차이가 많이 발생함)
   * 간이로는 input json파일을 넣어서 계산할 수 있으나 실제 process 된 데이터의 정확한 lumi를 데이터셋 별로 계산하려면 processedlumis파일이 필요함
   * real data의 luminosity 열에 값을 입력하고 해당 셀의 색깔을 reset합니다.
+5. TTLL Validation
+  * TTLL analyzer를 모든 샘플에 대해 실행해 validation합니다. ```cd $CMSSW_BASE/src/CATTools/CatAnalysis/test/TTLL
+./pass1.1_eventSel.py
+cd pass1
+./submit_sig_central.sh; ./submit_bkg_central.sh; ./submit_dat_central.sh
+```
+  * condor잡이 다 끝나면 다음을 실행합니다. ```cd ..
+pass1.2_cleanup.py
+pass2.1_selectSamples.py
+pass2.2_scaleMerge.py
+pass2.3_DYEstimation.py
+pass2.4_preview.py
+```
 
 ## (Draft) 데이터 샘플 리스트 finalize
 production이 완료되어 gDoc 입력까지 완료되었으면 이를 [git](https://github.com/vallot/CATTools-dataset)에 올립니다.
