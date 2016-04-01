@@ -33,7 +33,7 @@
   * real data의 luminosity 열에 값을 입력하고 해당 셀의 색깔을 reset합니다.
 
 ## (Draft) 데이터 샘플 리스트 finalize
-production이 완료되어 gDoc 입력까지 완료되었으면 이를 [https://github.com/vallot/CATTools-dataset](git)에 올립니다.
+production이 완료되어 gDoc 입력까지 완료되었으면 이를 [git](https://github.com/vallot/CATTools-dataset)에 올립니다.
 
   * 기존 production에서 일부를 수정하는 경우
 ```
