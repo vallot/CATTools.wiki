@@ -36,12 +36,16 @@ Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt```
   * real data의 luminosity 열에 값을 입력하고 해당 셀의 색깔을 reset합니다.
 
 ## (Draft) TTLL Validation
-  * TTLL analyzer를 모든 샘플에 대해 실행해 validation합니다. ```cd $CMSSW_BASE/src/CATTools/CatAnalysis/test/TTLL
+TTLL analyzer를 모든 샘플에 대해 실행해 validation합니다. 
+
+```cd $CMSSW_BASE/src/CATTools/CatAnalysis/test/TTLL
 ./pass1.1_eventSel.py
 cd pass1
 ./submit_sig_central.sh; ./submit_bkg_central.sh; ./submit_dat_central.sh
 ```
-  * condor잡이 다 끝나면 다음을 실행합니다. ```cd ..
+
+condor잡이 다 끝나면 다음을 실행합니다. 
+```cd ..
 pass1.2_cleanup.py
 pass2.1_selectSamples.py
 pass2.2_scaleMerge.py
