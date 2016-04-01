@@ -42,6 +42,7 @@ $CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset
 git checkout v76X
 git pull
 catGetDatasetInfo
+## gDoc에서 production note를 보고 제거할 파일이 있으면 파일 리스트를 직접 열어 주석처리한다. 
 git commit -m 'updated sample information' -a
 git push
 git tag v763_p1
@@ -62,9 +63,10 @@ git push origin v76X-legacy
 ## Update the master
 git checkout v76X
 catGetDatasetInfo
+## gDoc에서 production note를 보고 제거할 파일이 있으면 파일 리스트를 직접 열어 주석처리한다.
 git commit -m 'new production' -a
 git push
 git tag v764
-git push --tag
+git push --tags
 ```
 
