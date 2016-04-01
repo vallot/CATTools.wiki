@@ -31,3 +31,43 @@
   * PdmV 홈페이지나 lumi group의 hypernews를 찾아가서 가장 최신 버젼의 normtag를 사용해야 합니다. (잘못 사용하면 luminosity값의 차이가 많이 발생함)
   * 간이로는 input json파일을 넣어서 계산할 수 있으나 실제 process 된 데이터의 정확한 lumi를 데이터셋 별로 계산하려면 processedlumis파일이 필요함
   * real data의 luminosity 열에 값을 입력하고 해당 셀의 색깔을 reset합니다.
+
+## (Draft) 데이터 샘플 리스트 finalize
+production이 완료되어 gDoc 입력까지 완료되었으면 이를 git에 올립니다.
+
+  * 기존 production에서 일부를 수정하는 경우
+```
+$CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset
+git checkout v76X
+git pull
+catGetDatasetInfo
+git commit -m 'updated sample information' -a
+git push
+git tag v763_p1
+git push --tags
+```
+
+  * 새로운 production sample을 추가하는 경우
+```
+$CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset
+## Move previous contents in head branch to legacy, previous prod can be modified in some cases
+git reset --hard
+git fetch
+git checkout v76X-legacy
+git merge v76X
+git commit -m 'merged latest prod' -a
+git push origin v76X-legacy
+
+## Update the master
+git checkout v76X
+catGetDatasetInfo
+git commit -m 'new production' -a
+git push
+git tag v764
+git push --tag
+```
+
+  * `catGetDatasetInfo` 명령어로 업데이트 된 file list와 sample information json파일을 생성합니다.
+  * $CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset 디렉토리로 들어가서 업데이트 된 사항을 커밋합니다.
+    * 기존 production 샘플에서 수정 사항을 적용하는 경우 - master branch에 바로 커밋하고 push해서 적용합니다.
+    * 새로운 production을 생성하는 경우 - v76X 브랜치에 
