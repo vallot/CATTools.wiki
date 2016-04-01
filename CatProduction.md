@@ -11,8 +11,7 @@
 3. 수정된 catGetDatasetInfo 스크립트를 실행해 dataset json파일 가져오기
 
 ## 2. crab job submit
-
-ᇂ  1. crabSubmit 스크립트로 잡 생성 및 submit
+  1. crabSubmit 스크립트로 잡 생성 및 submit
   2. 제대로 완료 될 때까지 crab status로 체크하고 실패하는 경우 resubmit
     * 경우에 따라서는 1주일 이상 걸립니다.
     * Real data는 100%완료해야 함
