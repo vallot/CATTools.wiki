@@ -67,7 +67,3 @@ git tag v764
 git push --tag
 ```
 
-  * `catGetDatasetInfo` 명령어로 업데이트 된 file list와 sample information json파일을 생성합니다.
-  * $CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset 디렉토리로 들어가서 업데이트 된 사항을 커밋합니다.
-    * 기존 production 샘플에서 수정 사항을 적용하는 경우 - master branch에 바로 커밋하고 push해서 적용합니다.
-    * 새로운 production을 생성하는 경우 - v76X 브랜치에 
