@@ -4,6 +4,39 @@ Welcome to the CATTools wiki!
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 * How to start new production A-Z [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
 
+### 2016 March v7-6-5
+
+Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-4/CatProducer/python/catDefinitions_cfi.py)
+
+
+Full sample information can be found in the google spreadsheet
+ * [Google Spreadsheet for v7-6-4](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=773772766)
+```bash
+
+scram p -n cattools CMSSW CMSSW_7_6_3_patch2
+cd cattools/src
+cmsenv
+git cms-merge-topic vallot:cat76x
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git submodule init
+git submodule update
+git checkout -b prod v7-6-4
+
+cd $CMSSW_BASE/src
+scram setup lhapdf
+scram b -j 20
+cd $SRT_CMSSW_BASE_SCRAMRTDEL/src/CATTools/CatProducer/prod
+
+catGetDatasetInfo v7-6-4
+submitCrab3.py -n v7-6-4 -s
+
+```
+Samples are stored in KNU, in the usual ?
+
+
+
+
 ### 2016 March v7-6-4
 
 Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-4/CatProducer/python/catDefinitions_cfi.py)
