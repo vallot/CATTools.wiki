@@ -10,7 +10,7 @@ Production settings can be found in  [catDefinitions_cfi](https://github.com/val
 
 
 Full sample information can be found in the google spreadsheet
- * [Google Spreadsheet for v7-6-4](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=773772766)
+ * [Google Spreadsheet for v7-6-5](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=773772766)
 ```bash
 
 scram p -n cattools CMSSW CMSSW_7_6_3_patch2
