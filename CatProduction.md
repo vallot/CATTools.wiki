@@ -38,7 +38,8 @@ Cert_13TeV_16Dec2015ReReco_Collisions15_25ns_JSON.txt```
 ## (Draft) TTLL Validation
 TTLL analyzer를 모든 샘플에 대해 실행해 validation합니다. 
 
-```cd $CMSSW_BASE/src/CATTools/CatAnalysis/test/TTLL
+```bash
+cd $CMSSW_BASE/src/CATTools/CatAnalysis/test/TTLL
 ./pass1.1_eventSel.py
 cd pass1
 ./submit_sig_central.sh; ./submit_bkg_central.sh; ./submit_dat_central.sh
