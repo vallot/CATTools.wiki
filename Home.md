@@ -32,7 +32,7 @@ catGetDatasetInfo v7-6-5
 submitCrab3.py -n v7-6-5 -s
 
 ```
-Samples are stored in KNU, in the usual ?
+Samples are stored in KISTI, in the usual ?
 
 
 
