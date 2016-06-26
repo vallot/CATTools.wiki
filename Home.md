@@ -3,6 +3,45 @@ Welcome to the CATTools wiki!
 * How to do [Lumi-Block-Selections](https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections)
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 * How to start new production A-Z [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
+### 2016 June v8-0-0
+
+Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-4/CatProducer/python/catDefinitions_cfi.py)
+
+Full sample information can be found in the google spreadsheet
+ * [Google Spreadsheet for v8-0-0]https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1203220026)
+
+```bash
+
+cmsrel CMSSW_8_0_10
+cd CMSSW_8_0_10/src
+cmsenv
+git-cms-init
+git-cms-addpkg DataFormats/Common
+git-cms-addpkg DataFormats/RecoCandidate
+git-cms-addpkg EgammaAnalysis/ElectronTools
+git-cms-addpkg PhysicsTools/PatAlgos
+git-cms-addpkg PhysicsTools/TagAndProbe
+git-cms-addpkg RecoMET/METFilters
+git-cms-addpkg TopQuarkAnalysis/TopEventProducers
+git-cms-addpkg TopQuarkAnalysis/TopTools
+
+git remote add vallot https://github.com/vallot/cmssw
+git checkout cat80x
+
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git submodule init
+git submodule update
+git checkout -b prod v8-0-0
+
+cd $CMSSW_BASE/src
+scram setup lhapdf
+scram b -j 20
+cd $CMSSW_BASE/src/CATTools/CatProducer/prod
+
+submitCrab3.py -n v8-0-0 -s
+
+```
 
 ### 2016 March v7-6-5
 
