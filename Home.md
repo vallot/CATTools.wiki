@@ -37,6 +37,10 @@ git checkout -b prod v8-0-0
 cd $CMSSW_BASE/src
 scram setup lhapdf
 scram b -j 20
+
+cd $CMSWW_BASE/src/CATTools/CatProducer
+scram b runtests
+
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
 
 submitCrab3.py -n v8-0-0 -s
