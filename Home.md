@@ -12,21 +12,12 @@ Full sample information can be found in the google spreadsheet
 
 ```bash
 
-cmsrel CMSSW_8_0_10
-cd CMSSW_8_0_10/src
+cmsrel CMSSW_8_0_12
+cd CMSSW_8_0_12/src
 cmsenv
 git-cms-init
-git-cms-addpkg DataFormats/Common
-git-cms-addpkg DataFormats/RecoCandidate
-git-cms-addpkg EgammaAnalysis/ElectronTools
-git-cms-addpkg PhysicsTools/PatAlgos
-git-cms-addpkg PhysicsTools/TagAndProbe
-git-cms-addpkg RecoMET/METFilters
-git-cms-addpkg TopQuarkAnalysis/TopEventProducers
-git-cms-addpkg TopQuarkAnalysis/TopTools
-
-git remote add vallot https://github.com/vallot/cmssw
-git checkout cat80x
+git checkout -b cat80x
+git-cms-merge-topic vallot:cat80x
 
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
