@@ -39,13 +39,13 @@ submitCrab3.py -n v8-0-0 -s
 
 ```
 
-### 2016 March v7-6-5
+### 2016 March v7-6-6
 
-Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-4/CatProducer/python/catDefinitions_cfi.py)
+Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-6/CatProducer/python/catDefinitions_cfi.py)
 
 
 Full sample information can be found in the google spreadsheet
- * [Google Spreadsheet for v7-6-5](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=773772766)
+ * [Google Spreadsheet for v7-6-6](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=183143795)
 ```bash
 
 scram p -n cattools CMSSW CMSSW_7_6_3_patch2
