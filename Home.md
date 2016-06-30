@@ -30,7 +30,7 @@ cd $CMSSW_BASE/src
 scram setup lhapdf
 scram b -j 20
 
-cd $CMSWW_BASE/src/CATTools/CatProducer
+cd $CMSSW_BASE/src/CATTools/CatProducer
 scram b runtests
 
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
