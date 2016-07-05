@@ -6,7 +6,7 @@ Welcome to the CATTools wiki!
 
 ### 2016 July v8-0-0
 
-Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-4/CatProducer/python/catDefinitions_cfi.py)
+Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v8-0-0/CatProducer/python/catDefinitions_cfi.py)
 
 Full sample information can be found in the google spreadsheet
  * [Google Spreadsheet for v8-0-0](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1203220026)
