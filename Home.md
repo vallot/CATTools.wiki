@@ -4,7 +4,7 @@ Welcome to the CATTools wiki!
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 * How to start new production A-Z [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
 
-### 2016 June v8-0-0
+### 2016 July v8-0-0
 
 Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-4/CatProducer/python/catDefinitions_cfi.py)
 
@@ -39,7 +39,7 @@ submitCrab3.py -n v8-0-0 -s
 
 ```
 
-### 2016 March v7-6-6
+### 2016 June v7-6-6
 
 Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v7-6-6/CatProducer/python/catDefinitions_cfi.py)
 
