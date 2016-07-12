@@ -20,7 +20,7 @@ git-cms-init
 git checkout -b cat80x
 git-cms-merge-topic vallot:cat80x
 
-git clone git@github.com:vallot/CATTools.git
+git clone https://github.com/vallot/CATTools.git
 cd CATTools
 git submodule init
 git submodule update
@@ -52,7 +52,7 @@ scram p -n cattools CMSSW CMSSW_7_6_3_patch2
 cd cattools/src
 cmsenv
 git cms-merge-topic vallot:cat76x
-git clone git@github.com:vallot/CATTools.git
+git clone https://github.com/vallot/CATTools.git
 cd CATTools
 git submodule init
 git submodule update
