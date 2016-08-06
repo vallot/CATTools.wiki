@@ -4,7 +4,6 @@ Please, fellow below instruction.
 ## 1. Prepare for Job submit
 
 1. Create new tab to prodcution at [google doc](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit)
-에 dummy 샘플 리스트 생성
   * Recommend) Clone from last version's page.
   * Please, set the cell color to red to prevent to use bad dataset.
 2. Modify catGetDatasetInfo to add new page's gid
