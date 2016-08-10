@@ -38,7 +38,8 @@ scram b runtests
 
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
 
-submitCrab3.py -n v8-0-1 -s
+source /cvmfs/cms.cern.ch/crab3/crab.sh 
+python -i submitCrab3.py -n v8-0-1 -s
 
 ```
 
