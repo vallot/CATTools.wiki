@@ -36,6 +36,7 @@ scram b -j 20
 cd $CMSSW_BASE/src/CATTools/CatProducer
 scram b runtests
 
+###### (Optional) Below is for CATtuple Production. 
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
 
 source /cvmfs/cms.cern.ch/crab3/crab.sh 
