@@ -4,6 +4,49 @@ Welcome to the CATTools wiki!
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 * How to start new production A-Z [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
 
+### 2016 December(?) v8-0-3 (in preparation)
+```bash
+
+cmsrel CMSSW_8_0_20
+cd CMSSW_8_0_20/src
+cmsenv
+git cms-init -q
+
+#CMSSW
+git checkout -b cat80x
+git cms-merge-topic vallot:cat80x ## to be updated
+cd EgammaAnalysis/ElectronTools/data
+git clone -b ICHEP2016_v2 https://github.com/ECALELFS/ScalesSmearings.git
+
+cd $CMSSW_BASE/external
+cd slc6_amd64_gcc530/
+git clone https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data/RecoEgamma/ElectronIdentification/data
+cd data/RecoEgamma/ElectronIdentification/data
+git checkout egm_id_80X_v1
+
+#CATTOOLS
+cd $CMSSW_BASE/src
+git clone https://github.com/vallot/CATTools.git
+cd CATTools
+git submodule init
+git submodule update
+git checkout -b prod v8-0-3
+
+cd $CMSSW_BASE/src
+scram setup lhapdf
+scram b -j 20
+
+cd $CMSSW_BASE/src/CATTools/CatProducer
+scram b runtests
+
+###### (Optional) Below is for CATtuple Production. 
+cd $CMSSW_BASE/src/CATTools/CatProducer/prod
+
+source /cvmfs/cms.cern.ch/crab3/crab.sh 
+python -i submitCrab3.py -n v8-0-3 -s
+
+```
+
 ### 2016 November v8-0-2
 
 Production settings can be found in  [catDefinitions_cfi](https://github.com/vallot/CATTools/blob/v8-0-2/CatProducer/python/catDefinitions_cfi.py)
