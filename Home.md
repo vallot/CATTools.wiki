@@ -18,11 +18,10 @@ git cms-merge-topic vallot:cat80x ## to be updated
 cd EgammaAnalysis/ElectronTools/data
 git clone -b ICHEP2016_v2 https://github.com/ECALELFS/ScalesSmearings.git
 
-cd $CMSSW_BASE/external
-cd slc6_amd64_gcc530/
-git clone https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data/RecoEgamma/ElectronIdentification/data
-cd data/RecoEgamma/ElectronIdentification/data
+git clone -n https://github.com/ikrav/RecoEgamma-ElectronIdentification.git tempEGMData
+cd tempEGMData
 git checkout egm_id_80X_v1
+mv Spring16* ../RecoEgamma/ElectronIdentification/data/
 
 #CATTOOLS
 cd $CMSSW_BASE/src
