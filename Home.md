@@ -21,7 +21,9 @@ git clone -b ICHEP2016_v2 https://github.com/ECALELFS/ScalesSmearings.git
 git clone -n https://github.com/ikrav/RecoEgamma-ElectronIdentification.git tempEGMData
 cd tempEGMData
 git checkout egm_id_80X_v1
-mv Spring16* ../RecoEgamma/ElectronIdentification/data/
+mv Spring16* $CMSSW_BASE/src/RecoEgamma/ElectronIdentification/data/
+cd ..
+rm -rf tempEGMData
 
 #CATTOOLS
 cd $CMSSW_BASE/src
