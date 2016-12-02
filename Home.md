@@ -5,6 +5,10 @@ Welcome to the CATTools wiki!
 * How to start new production A-Z [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
 
 ### 2016 December v8-0-3
+Production detailed settings can be found in [https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis](twiki)
+
+Full sample information can be found in the [https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1456963899](google spreadsheet)
+
 ```bash
 
 cmsrel CMSSW_8_0_20
