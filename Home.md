@@ -35,7 +35,7 @@ git clone https://github.com/vallot/CATTools.git
 cd CATTools
 git submodule init
 git submodule update
-git checkout -b prod v8-0-3
+git checkout -b prod v8-0-3p1
 
 cd $CMSSW_BASE/src
 scram setup lhapdf
