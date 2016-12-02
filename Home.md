@@ -4,7 +4,7 @@ Welcome to the CATTools wiki!
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 * How to start new production A-Z [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
 
-### 2016 December(?) v8-0-3 (in preparation)
+### 2016 December v8-0-3
 ```bash
 
 cmsrel CMSSW_8_0_20
