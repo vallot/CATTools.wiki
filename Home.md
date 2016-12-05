@@ -41,10 +41,10 @@ cd $CMSSW_BASE/src
 scram setup lhapdf
 scram b -j 20
 
+###### (Optional) Below is for CATtuple Production. 
 cd $CMSSW_BASE/src/CATTools/CatProducer
 scram b runtests
 
-###### (Optional) Below is for CATtuple Production. 
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
 
 source /cvmfs/cms.cern.ch/crab3/crab.sh 
