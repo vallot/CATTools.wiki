@@ -49,6 +49,8 @@ cd $CMSSW_BASE/src/CATTools/CatProducer/prod
 
 source /cvmfs/cms.cern.ch/crab3/crab.sh 
 python -i submitCrab3.py -n v8-0-3 -s
+## or, submitCrabFromJSON.py v8-0-3
+## or, submitCrabFromJSON.py ../../CatAnalyzer/data/dataset/dataset.json v8-0-3
 
 ```
 
