@@ -18,7 +18,7 @@ git cms-init -q
 
 #CMSSW
 git checkout -b cat80x
-git cms-merge-topic vallot:cat80x ## to be updated
+git cms-merge-topic vallot:cat80x
 cd EgammaAnalysis/ElectronTools/data
 git clone -b ICHEP2016_v2 https://github.com/ECALELFS/ScalesSmearings.git
 
