@@ -9,6 +9,8 @@ Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki
 
 Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1456963899)
 
+* Modification to run 76X samples: disable FatJets by commenting out CATTools/CatProducer/python/producers/fatjetProducer_cfi.py
+
 ```bash
 
 cmsrel CMSSW_8_0_20
