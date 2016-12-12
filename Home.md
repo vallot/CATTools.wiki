@@ -12,6 +12,7 @@ Full sample information can be found in the [google spreadsheet](https://docs.go
 * Modification to run 76X samples: disable FatJets by commenting out CATTools/CatProducer/python/producers/fatjetProducer_cfi.py
 
 ```bash
+source /cvmfs/cms.cern.ch/crab3/crab.sh 
 
 cmsrel CMSSW_8_0_20
 cd CMSSW_8_0_20/src
