@@ -4,6 +4,75 @@ Welcome to the CATTools wiki!
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 * How to start new production A-Z [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
 
+### 2017 January v8-0-4
+Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
+
+Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1689385956)
+
+* Modification to run 76X samples: disable FatJets by commenting out CATTools/CatProducer/python/producers/fatjetProducer_cfi.py
+
+```bash
+source /cvmfs/cms.cern.ch/crab3/crab.sh 
+
+cmsrel CMSSW_8_0_25
+cd CMSSW_8_0_25/src/
+cmsenv
+git-cms-init
+git checkout -b cat80x
+
+git-cms-addpkg RecoEgamma/ElectronIdentification
+git-cms-addpkg EgammaAnalysis/ElectronTools
+
+git-cms-merge-topic -u jhgoh:PseudoTop-TOPLHCWG2016-from8024p1
+git-cms-merge-topic -u cms-met:fromCMSSW_8_0_20_postICHEPfilter
+git cms-merge-topic -u ikrav:egm_id_80X_v3
+git cms-merge-topic -u ikrav:egm_id_80X_v3_photons
+git cms-merge-topic -u shervin86:Moriond2017_JEC_energyScales
+git cms-merge-topic -u Sam-Harper:HEEPV70VID_8010_ReducedCheckout
+git cms-merge-topic -u Sam-Harper:PackedCandNoPuppi
+git cms-merge-topic -u mverzett:DeepFlavour-from-CMSSW_8_0_21
+
+git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data1 
+git clone -b  egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-PhotonIdentification.git data2
+git clone git@github.com:cms-data/RecoEgamma-ElectronIdentification data3
+
+rsync -avz data1/* RecoEgamma/ElectronIdentification/data/
+rsync -avz data2/* RecoEgamma/ElectronIdentification/data/
+rsync -avz data3/* RecoEgamma/PhotonIdentification/data/
+
+cd EgammaAnalysis/ElectronTools/data/
+git clone git@github.com:ECALELFS/ScalesSmearings
+cd -
+
+mkdir RecoBTag/DeepFlavour/data
+wget http://home.fnal.gov/~verzetti//DeepFlavour/training/DeepFlavourNoSL.json -O  RecoBTag/DeepFlavour/data/DeepFlavourNoSL.json
+
+rm -rf data1 data2 data3
+
+#CATTOOLS
+cd $CMSSW_BASE/src
+git clone https://github.com/vallot/CATTools.git
+cd CATTools
+git submodule init
+git submodule update
+#git checkout -b prod v8-0-4 # We do not have the tag for this
+
+cd $CMSSW_BASE/src
+scram setup lhapdf
+scram b -j 20
+
+###### (Optional) The following is for CATTuple Production. 
+cd $CMSSW_BASE/src/CATTools/CatProducer
+scram b runtests
+
+cd $CMSSW_BASE/src/CATTools/CatProducer/prod
+
+python -i submitCrab3.py -n v8-0-3 -s
+## or, submitCrabFromJSON.py v8-0-3
+## or, submitCrabFromJSON.py ../../CatAnalyzer/data/dataset/dataset.json v8-0-3
+
+```
+
 ### 2016 December v8-0-3
 Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
 
