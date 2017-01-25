@@ -29,6 +29,7 @@ git cms-merge-topic -u shervin86:Moriond2017_JEC_energyScales
 git cms-merge-topic -u Sam-Harper:HEEPV70VID_8010_ReducedCheckout
 git cms-merge-topic -u Sam-Harper:PackedCandNoPuppi
 git cms-merge-topic -u mverzett:DeepFlavour-from-CMSSW_8_0_21
+git cms-merge-topic -u gpetruc:badMuonFilters_80X
 
 git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data1 
 git clone -b  egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-PhotonIdentification.git data2
