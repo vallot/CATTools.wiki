@@ -8,6 +8,8 @@ CATTools is an analysis framework for the CMS experiment.
 * How to do [Lumi-Block-Selections](https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections)
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
 
+The sample information are retrieved in JSON format when you run "catGetDatasetInfo" command.
+`CATTools/CatAnalyzer/data/dataset/dataset.json` includes all information.
 
 ### How to set up and use v804
 
