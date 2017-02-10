@@ -3,7 +3,7 @@ Welcome to the CATTools wiki!
 CATTools is an analysis framework for the CMS experiment.
 
 * For the new sample production [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
-  * Summary of production campaigns [CatProduction campaigns](https://github.com/vallot/CATTools/wiki/CatProduction-campaigns)
+  * Summary of production campaigns [80X campaigns](https://github.com/vallot/CATTools/wiki/Campaigns-80X) [old 74X campaigns](https://github.com/vallot/CATTools/wiki/Campaigns-74X)
   * Detailed descriptions (with top quark analysis specific information) [CATToolsTopAnalysis](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
 * How to do [Lumi-Block-Selections](https://github.com/vallot/CATTools/wiki/Lumi-Block-Selections)
 * How to do [PileUp-ReWeighting](https://github.com/vallot/CATTools/wiki/PileUp-ReWeighting)
