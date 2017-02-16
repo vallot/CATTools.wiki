@@ -22,8 +22,11 @@ git-cms-init
 git clone https://github.com/vallot/CATTools
 cd CATTools
 git submodule init
-git submodule checkout
-cd ..
+git submodule update
+cd CommonTools/scripts
+git checkout master
+git pull
+cd ../../..
 
 scram b -j20
 catGetDatasetInfo v8-0-4
