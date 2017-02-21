@@ -1,8 +1,67 @@
 # Production campaigns and recipes
-
-### 2017 January v8-0-4
 Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
 
+### 2017 Feb v8-0-5
+Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1789422560)
+
+```bash
+scram project -n v805 CMSSW_8_0_26_patch1
+cd v805/src/
+cmsenv
+git-cms-init
+git checkout -b cat80x
+
+git-cms-addpkg RecoEgamma/ElectronIdentification
+git-cms-addpkg EgammaAnalysis/ElectronTools
+
+git-cms-merge-topic -u jhgoh:PseudoTop-TOPLHCWG2016-from8024p1
+git-cms-merge-topic -u cms-met:fromCMSSW_8_0_20_postICHEPfilter
+git cms-merge-topic -u ikrav:egm_id_80X_v3_photons
+git cms-merge-topic -u shervin86:Moriond2017_JEC_energyScales
+git cms-merge-topic -u Sam-Harper:HEEPV70VID_8010_ReducedCheckout
+git cms-merge-topic -u mverzett:DeepFlavour-from-CMSSW_8_0_21
+
+git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data1 
+git clone -b  egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-PhotonIdentification.git data2
+git clone git@github.com:cms-data/RecoEgamma-ElectronIdentification data3
+
+rsync -avz data1/* RecoEgamma/ElectronIdentification/data/
+rsync -avz data2/* RecoEgamma/ElectronIdentification/data/
+rsync -avz data3/* RecoEgamma/PhotonIdentification/data/
+
+cd EgammaAnalysis/ElectronTools/data
+wget https://github.com/cms-egamma/RegressionDatabase/blob/master/SQLiteFiles/GED_80X_Winter2016/ged_regression_20170114.db?raw=true -O ged_regression_20170114.db
+sed -i -e 's;connect=.*;connect = cms.string('sqlite_file:../data/ged_regression_20170114.db');g'
+cd -
+
+cd EgammaAnalysis/ElectronTools/data/
+git clone git@github.com:ECALELFS/ScalesSmearings
+cd -
+
+mkdir RecoBTag/DeepFlavour/data
+wget http://home.fnal.gov/~verzetti//DeepFlavour/training/DeepFlavourNoSL.json -O  RecoBTag/DeepFlavour/data/DeepFlavourNoSL.json
+
+rm -rf data1 data2 data3
+
+git clone https://github.com/vallot/CATTools
+cd CATTools
+git checkout -b v8-0-5 v8-0-5
+git submodule init
+git submodule update
+cd ..
+
+## Production only - remove large files because of limitation in crab job file size
+rm -f CATTools/CatAnalyzer/data/KinReco_input.root
+rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
+rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
+rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
+rm -f RecoEgamma/ElectronIdentification/data/Spring15
+rm -f RecoEgamma/PhotonIdentification/data/Spring15 RecoEgamma/PhotonIdentification/data/PHYS14
+
+scram b -j30
+```
+
+### 2017 January v8-0-4
 Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1689385956)
 
 ```bash
