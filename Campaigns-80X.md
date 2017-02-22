@@ -2,6 +2,8 @@
 Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
 
 ### 2017 Feb v8-0-5
+Note: this production is not 100% complete. Due to the site-specific storage problem, some files are broken (it opens, but fails to read objects)
+
 Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1789422560)
 
 ```bash
@@ -17,7 +19,7 @@ git-cms-addpkg EgammaAnalysis/ElectronTools
 git-cms-merge-topic -u jhgoh:PseudoTop-TOPLHCWG2016-from8024p1
 git-cms-merge-topic -u cms-met:fromCMSSW_8_0_20_postICHEPfilter
 git cms-merge-topic -u ikrav:egm_id_80X_v3_photons
-git cms-merge-topic -u shervin86:Moriond2017_JEC_energyScales
+git-cms-merge-topic -u rafaellopesdesa:EgammaAnalysis80_EGMSmearer_Moriond17_23Jan
 git cms-merge-topic -u Sam-Harper:HEEPV70VID_8010_ReducedCheckout
 git cms-merge-topic -u mverzett:DeepFlavour-from-CMSSW_8_0_21
 
@@ -31,12 +33,13 @@ rsync -avz data3/* RecoEgamma/PhotonIdentification/data/
 
 cd EgammaAnalysis/ElectronTools/data
 wget https://github.com/cms-egamma/RegressionDatabase/blob/master/SQLiteFiles/GED_80X_Winter2016/ged_regression_20170114.db?raw=true -O ged_regression_20170114.db
-sed -i -e 's;connect=.*;connect = cms.string('sqlite_file:../data/ged_regression_20170114.db');g'
 cd -
 
 cd EgammaAnalysis/ElectronTools/data/
 git clone git@github.com:ECALELFS/ScalesSmearings
-cd -
+cd ScalesSmearings/
+git checkout Moriond17_23Jan_v1 -b Moriond17_23Jan_v1
+cd ../../../
 
 mkdir RecoBTag/DeepFlavour/data
 wget http://home.fnal.gov/~verzetti//DeepFlavour/training/DeepFlavourNoSL.json -O  RecoBTag/DeepFlavour/data/DeepFlavourNoSL.json
@@ -59,6 +62,11 @@ rm -f RecoEgamma/ElectronIdentification/data/Spring15
 rm -f RecoEgamma/PhotonIdentification/data/Spring15 RecoEgamma/PhotonIdentification/data/PHYS14
 
 scram b -j30
+
+## Production only - do the unit test
+cd CATTools/CatProducer
+voms-proxy-init -voms cms
+scram b runtests
 ```
 
 ### 2017 January v8-0-4
