@@ -48,7 +48,7 @@ rm -rf data1 data2 data3
 
 git clone https://github.com/vallot/CATTools
 cd CATTools
-git checkout -b v8-0-5 v8-0-5
+# git checkout -b v8-0-5 v8-0-5
 git submodule init
 git submodule update
 cd ..
