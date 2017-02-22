@@ -39,7 +39,7 @@ cd EgammaAnalysis/ElectronTools/data/
 git clone git@github.com:ECALELFS/ScalesSmearings
 cd ScalesSmearings/
 git checkout Moriond17_23Jan_v1 -b Moriond17_23Jan_v1
-cd ../../../
+cd ../../../..
 
 mkdir RecoBTag/DeepFlavour/data
 wget http://home.fnal.gov/~verzetti//DeepFlavour/training/DeepFlavourNoSL.json -O  RecoBTag/DeepFlavour/data/DeepFlavourNoSL.json
