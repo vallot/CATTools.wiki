@@ -17,7 +17,7 @@ git-cms-addpkg RecoEgamma/ElectronIdentification
 git-cms-addpkg EgammaAnalysis/ElectronTools
 
 git-cms-merge-topic -u jhgoh:PseudoTop-TOPLHCWG2016-from8024p1
-git-cms-merge-topic -u cms-met:fromCMSSW_8_0_20_postICHEPfilter
+git cms-merge-topic -u cms-met:METRecipe_8020 ## from https://twiki.cern.ch/twiki/bin/view/CMSPublic/ReMiniAOD03Feb2017Notes#EGM
 git cms-merge-topic -u ikrav:egm_id_80X_v3_photons
 git-cms-merge-topic -u rafaellopesdesa:EgammaAnalysis80_EGMSmearer_Moriond17_23Jan
 git cms-merge-topic -u Sam-Harper:HEEPV70VID_8010_ReducedCheckout
