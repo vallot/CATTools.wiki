@@ -63,6 +63,8 @@ rm -f RecoEgamma/PhotonIdentification/data/Spring15 RecoEgamma/PhotonIdentificat
 
 scram b -j30
 
+catGetDatasetInfo
+
 ## Production only - do the unit test
 cd CATTools/CatProducer
 voms-proxy-init -voms cms
