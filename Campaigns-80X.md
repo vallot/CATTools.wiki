@@ -1,14 +1,14 @@
 # Production campaigns and recipes
 Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
 
-### 2017 Feb v8-0-5
+### 2017 Mar v8-0-6
 Note: this production is not 100% complete. Due to the site-specific storage problem, some files are broken (it opens, but fails to read objects)
 
-Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1789422560)
+Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1729717676)
 
 ```bash
-scram project -n v805 CMSSW_8_0_26_patch1
-cd v805/src/
+scram project -n v806 CMSSW_8_0_26_patch1
+cd v806/src/
 cmsenv
 git-cms-init
 git checkout -b cat80x
@@ -24,7 +24,7 @@ git cms-merge-topic -u Sam-Harper:HEEPV70VID_8010_ReducedCheckout
 git cms-merge-topic -u mverzett:DeepFlavour-from-CMSSW_8_0_21
 
 git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data1 
-git clone -b  egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-PhotonIdentification.git data2
+git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-PhotonIdentification.git data2
 git clone git@github.com:cms-data/RecoEgamma-ElectronIdentification data3
 
 rsync -avz data1/* RecoEgamma/ElectronIdentification/data/
@@ -48,7 +48,7 @@ rm -rf data1 data2 data3
 
 git clone https://github.com/vallot/CATTools
 cd CATTools
-# git checkout -b v8-0-5 v8-0-5
+git checkout -b v8-0-6 v8-0-6
 git submodule init
 git submodule update
 cd ..
@@ -70,6 +70,8 @@ cd CATTools/CatProducer
 voms-proxy-init -voms cms
 scram b runtests
 ```
+
+### 2017 Feb v8-0-5 : discarded due to broken files and outdated recipes
 
 ### 2017 January v8-0-4
 Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1689385956)
