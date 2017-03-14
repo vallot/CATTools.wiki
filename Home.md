@@ -11,11 +11,11 @@ CATTools is an analysis framework for the CMS experiment.
 The sample information are retrieved in JSON format when you run "catGetDatasetInfo" command.
 `CATTools/CatAnalyzer/data/dataset/dataset.json` includes all information.
 
-### How to set up and use v804
+### How to set up and use v806
 
 ```
-cmsrel CMSSW_8_0_25
-cd CMSSW_8_0_25/src
+cmsrel CMSSW_8_0_26_patch1
+cd CMSSW_8_0_26_patch1/src
 cmsenv
 git-cms-init
 
@@ -29,5 +29,5 @@ git pull
 cd ../../..
 
 scram b -j20
-catGetDatasetInfo v8-0-4
+catGetDatasetInfo v8-0-6
 ```
