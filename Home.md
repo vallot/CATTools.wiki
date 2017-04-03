@@ -17,7 +17,6 @@ The sample information are retrieved in JSON format when you run "catGetDatasetI
 cmsrel CMSSW_8_0_26_patch1
 cd CMSSW_8_0_26_patch1/src
 cmsenv
-git-cms-init
 
 git clone https://github.com/vallot/CATTools
 cd CATTools
