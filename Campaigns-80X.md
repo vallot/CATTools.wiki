@@ -1,9 +1,45 @@
 # Production campaigns and recipes
 Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
 
-### 2017 Mar v8-0-6
-Note: this production is not 100% complete. Due to the site-specific storage problem, some files are broken (it opens, but fails to read objects)
+### 2017 June v8-0-7
+Recipe is in preparation.
+Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=627261456)
 
+```bash
+scram project -n v807 CMSSW_8_0_28_patch1
+cd v807/src
+cmsenv
+git-cms-init
+git checkout -b cat80x
+
+git-cms-merge-topic 18116 ## GenParticles2HepMC for MiniAOD
+
+git clone https://github.com/vallot/CATTools
+cd CATTools
+git checkout -b v8-0-7 master ## should be changed
+git submodule init
+git submodule update
+cd ..
+
+## Production only - remove large files because of limitation in crab job file size
+rm -f CATTools/CatAnalyzer/data/KinReco_input.root
+rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
+rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
+rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
+rm -f RecoEgamma/ElectronIdentification/data/Spring15
+rm -f RecoEgamma/PhotonIdentification/data/Spring15 RecoEgamma/PhotonIdentification/data/PHYS14
+
+scram b -j30
+
+catGetDatasetInfo
+
+## Production only - do the unit test
+cd CATTools/CatProducer
+voms-proxy-init -voms cms
+scram b runtests
+```
+
+### 2017 Mar v8-0-6
 Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=1729717676)
 
 ```bash
