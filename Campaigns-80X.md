@@ -18,8 +18,8 @@ git-cms-addpkg RecoMET/METFilters
 git-cms-addpkg RecoEgamma/ElectronIdentification
 git-cms-addpkg EgammaAnalysis/ElectronTools
 
-git cms-merge-topic ikrav:egm_id_80X_v3_photons
-git cms-merge-topic cms-egamma:EGM_gain_v1
+git-cms-merge-topic -u ikrav:egm_id_80X_v3_photons
+git-cms-merge-topic -u cms-egamma:EGM_gain_v1
 
 git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data1 
 git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-PhotonIdentification.git data2
