@@ -14,6 +14,16 @@ git checkout -b cat80x
 
 git-cms-merge-topic 18116 ## GenParticles2HepMC for MiniAOD
 
+git-cms-addpkg RecoMET/METFilters
+
+git cms-merge-topic ikrav:egm_id_80X_v3_photons
+git cms-merge-topic cms-egamma:EGM_gain_v1
+cd EgammaAnalysis/ElectronTools/data
+git clone -b Moriond17_gainSwitch_unc https://github.com/ECALELFS/ScalesSmearings.git
+wget https://github.com/cms-egamma/RegressionDatabase/blob/master/SQLiteFiles/GED_80X_Winter2016/ged_regression_20170114.db?raw=true -O ged_regression_20170114.db
+
+sed -i 's/badGlobalMuonTagger.clone/badGlobalMuonTaggerMAOD.clone/g' RecoMET/METFilters/python/badGlobalMuonTaggersMiniAOD_cff.py
+
 git clone https://github.com/vallot/CATTools
 cd CATTools
 git checkout -b v8-0-7 master ## should be changed
