@@ -12,12 +12,12 @@ cmsenv
 git-cms-init
 git checkout -b cat80x
 
-git-cms-merge-topic 18116 ## GenParticles2HepMC for MiniAOD
-
 git-cms-addpkg RecoMET/METFilters
 git-cms-addpkg RecoEgamma/ElectronIdentification
 git-cms-addpkg EgammaAnalysis/ElectronTools
+git-cms-addpkg GeneratorInterface/RivetInterface
 
+git-cms-merge-topic -u 18116 ## GenParticles2HepMC for MiniAOD
 git-cms-merge-topic -u ikrav:egm_id_80X_v3_photons
 git-cms-merge-topic -u cms-egamma:EGM_gain_v1
 
