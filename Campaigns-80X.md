@@ -43,8 +43,6 @@ rsync -avz data2/* RecoEgamma/ElectronIdentification/data/
 rsync -avz data3/* RecoEgamma/PhotonIdentification/data/
 rm -rf data1 data2 data3
 
-cd -
-
 git clone https://github.com/vallot/CATTools
 cd CATTools
 git checkout -b v8-0-7 master ## should be changed
@@ -57,8 +55,8 @@ rm -f CATTools/CatAnalyzer/data/KinReco_input.root
 rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
 rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
 rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
-rm -f RecoEgamma/ElectronIdentification/data/Spring15
-rm -f RecoEgamma/PhotonIdentification/data/Spring15 RecoEgamma/PhotonIdentification/data/PHYS14
+rm -rf RecoEgamma/ElectronIdentification/data/Spring15
+rm -rf RecoEgamma/PhotonIdentification/data/Spring15 RecoEgamma/PhotonIdentification/data/PHYS14
 
 scram b -j30
 
