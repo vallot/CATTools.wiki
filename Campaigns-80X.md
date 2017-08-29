@@ -55,8 +55,8 @@ rm -f CATTools/CatAnalyzer/data/KinReco_input.root
 rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
 rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
 rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
-rm -rf RecoEgamma/ElectronIdentification/data/Spring15
-rm -rf RecoEgamma/PhotonIdentification/data/Spring15 RecoEgamma/PhotonIdentification/data/PHYS14
+rm -rf RecoEgamma/*Identification/data/Spring15
+rm -rf RecoEgamma/*Identification/data/PHYS14
 
 scram b -j30
 
