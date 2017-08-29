@@ -34,9 +34,6 @@ mkdir -p RecoBTag/DeepFlavour/data
 wget http://home.fnal.gov/~verzetti//DeepFlavour/training/DeepFlavourNoSL.json -O  RecoBTag/DeepFlavour/data/DeepFlavourNoSL.json
 wget http://mon.iihe.ac.be/~smoortga/DeepFlavour/CMSSW_implementation_DeepCMVA/Model_DeepCMVA.json -O RecoBTag/DeepFlavour/data/Model_DeepCMVA.json
 
----
-
-
 git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data1 
 git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-PhotonIdentification.git data2
 git clone https://github.com/cms-data/RecoEgamma-ElectronIdentification data3
@@ -45,7 +42,6 @@ rsync -avz data1/* RecoEgamma/ElectronIdentification/data/
 rsync -avz data2/* RecoEgamma/ElectronIdentification/data/
 rsync -avz data3/* RecoEgamma/PhotonIdentification/data/
 rm -rf data1 data2 data3
-
 
 cd -
 
