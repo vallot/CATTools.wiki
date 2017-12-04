@@ -1,7 +1,7 @@
 # Production campaigns and recipes
 Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
 
-### 2017 Nov v8-0-8
+### 2017 Nov v8-0-8 (with single lepton dijet skim)
 Based on CMSSW_8_0_29
 Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=714231089)
 
