@@ -1,6 +1,20 @@
 # Production campaigns and recipes
 Production detailed settings can be found in [twiki](https://twiki.cern.ch/twiki/bin/view/CMS/CATToolsTopAnalysis)
 
+### 2017 Nov v8-0-8
+Based on CMSSW_8_0_29
+Full sample information can be found in the [google spreadsheet](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=714231089)
+
+```
+wget https://raw.githubusercontent.com/vallot/CATTools/v8-0-8/setup.sh
+source setup.sh
+
+## Production only - do the unit test
+cd CATTools/CatProducer
+voms-proxy-init -voms cms
+scram b runtests
+```
+
 ### 2017 June v8-0-7
 Based on CMSSW_8_0_29
 Recipe is in preparation.
