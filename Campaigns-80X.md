@@ -53,7 +53,7 @@ git cms-merge-topic -u mverzett:DeepFlavour-from-CMSSW_8_0_21
 
 git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-ElectronIdentification.git data1 
 git clone -b egm_id_80X_v1 https://github.com/ikrav/RecoEgamma-PhotonIdentification.git data2
-git clone git@github.com:cms-data/RecoEgamma-ElectronIdentification data3
+git clone https://github.com/cms-data/RecoEgamma-ElectronIdentification.git data3
 
 rsync -avz data1/* RecoEgamma/ElectronIdentification/data/
 rsync -avz data2/* RecoEgamma/ElectronIdentification/data/
@@ -64,7 +64,7 @@ wget https://github.com/cms-egamma/RegressionDatabase/blob/master/SQLiteFiles/GE
 cd -
 
 cd EgammaAnalysis/ElectronTools/data/
-git clone git@github.com:ECALELFS/ScalesSmearings
+git clone https://github.com/ECALELFS/ScalesSmearings.git
 cd ScalesSmearings/
 git checkout Moriond17_23Jan_v1 -b Moriond17_23Jan_v1
 cd ../../../..
