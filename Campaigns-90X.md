@@ -17,4 +17,45 @@ Retrieve latest dataset list
 ```
 catGetDatasetInfo v9-0-0
 ```
-Then the dataset information is kept in `CATTools/CatAnalyzer/data/dataset`
+Then the dataset information is kept in `CATTools/CatAnalyzer/data/dataset/dataset.json`. This json file contains details of dataset information and the production will be based on this information.
+
+```
+[
+    {
+        "DataSetName": "/SingleMuon/Run2016B-03Feb2017_ver2-v2/MINIAOD",
+        "avgWgt": 1.0,
+        "colour": 0,
+        "lumi": 0.0,
+        "name": "SingleMuon_Run2016B",
+        "nevt": 158145722,
+        "options": "globalTag=80X_dataRun2_2016SeptRepro_v7,doSkim=1",
+        "path": "/store/group/CAT/v8-0-8/SingleMuon/Run2016B-03Feb2017_ver2-v2/171126_141240",
+        "title": "SingleMuon",
+        "type": "Data",
+        "xsec": 0.0
+    },
+    {
+        "DataSetName": "/SingleMuon/Run2016C-03Feb2017-v1/MINIAOD",
+        "avgWgt": 1.0,
+        "colour": 0,
+        "lumi": 0.0,
+        "name": "SingleMuon_Run2016C",
+        "nevt": 67441308,
+        "options": "globalTag=80X_dataRun2_2016SeptRepro_v7,doSkim=1",
+        "path": "/store/group/CAT/v8-0-8/SingleMuon/Run2016C-03Feb2017-v1/171126_141429",
+        "title": "SingleMuon",
+        "type": "Data",
+        "xsec": 0.0
+    }
+}
+```
+
+Edit this file (or copy) if you want change options or remove un-necessary datasets, add new ones, etc.
+
+Then you are ready to submit jobs
+```
+cd $CMSSW_BASE/src/CATTools/CatProducer/prod
+./submitCrabFromJSON.py v900 $CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset/dataset.json
+```
+
+then the prod will start soon.
