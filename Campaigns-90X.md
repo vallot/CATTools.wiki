@@ -55,7 +55,7 @@ Edit this file (or copy) if you want change options or remove un-necessary datas
 Then you are ready to submit jobs
 ```
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
-./submitCrabFromJSON.py v900 $CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset/dataset.json
+./submitCrabFromJSON.py $CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset/dataset.json v900
 ```
 
 then the prod will start soon.
