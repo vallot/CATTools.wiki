@@ -13,3 +13,8 @@ git clone https://github.com/vallot/CATTools v90x
 scram b -j8
 ```
 
+Retrieve latest dataset list
+```
+catGetDatasetInfo v9-0-0
+```
+Then the dataset information is kept in `CATTools/CatAnalyzer/data/dataset`
