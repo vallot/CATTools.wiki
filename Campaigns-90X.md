@@ -52,6 +52,15 @@ Then the dataset information is kept in `CATTools/CatAnalyzer/data/dataset/datas
 
 Edit this file (or copy) if you want change options or remove un-necessary datasets, add new ones, etc.
 
+Before submitting jobs, verify your setup is correct.
+
+```
+cd CATTools/CatProducer/test
+scram b runtests
+```
+
+This should not raise any error.
+
 Then you are ready to submit jobs
 ```
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
