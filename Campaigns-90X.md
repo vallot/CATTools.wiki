@@ -9,7 +9,7 @@ cmsrel CMSSW_9_2_14_patch2
 cd CMSSW_9_2_14_patch2/src
 cmsenv
 git-cms-init
-git clone https://github.com/vallot/CATTools v90x
+git clone https://github.com/vallot/CATTools -b cat90x
 scram b -j8
 ```
 
