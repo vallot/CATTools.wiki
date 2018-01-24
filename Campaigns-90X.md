@@ -61,6 +61,13 @@ scram b runtests
 
 This should not raise any error.
 
+To produce single catTuple, you can test like this:
+```
+cd $CMSSW_BASE/src/CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py \
+  'maxEvents=100' 'runOnMC=0' 'useMiniAOD=1' 'globalTag=92X_dataRun2_Prompt_v11'
+```
+
 Then you are ready to submit jobs
 ```
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
