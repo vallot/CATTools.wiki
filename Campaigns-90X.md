@@ -5,6 +5,7 @@ https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74Qy
 
 Initial setup
 ```
+source /cvmfs/cms.cern.ch/crab3/crab.sh
 cmsrel CMSSW_9_2_14_patch2
 cd CMSSW_9_2_14_patch2/src
 cmsenv
