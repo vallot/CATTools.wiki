@@ -68,7 +68,18 @@ cmsRun PAT2CAT_cfg.py \
   'maxEvents=100' 'runOnMC=0' 'useMiniAOD=1' 'globalTag=92X_dataRun2_Prompt_v11'
 ```
 
-Then you are ready to submit jobs
+Then you are ready to submit jobs. Before submitting your job, you have to remove some heavily large files.
+```
+## Production only - remove large files because of limitation in crab job file size
+rm -f CATTools/CatAnalyzer/data/KinReco_input.root
+rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
+rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
+rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
+#rm -rf RecoEgamma/ElectronIdentification/data/Spring15
+#rm -rf RecoEgamma/PhotonIdentification/data/Spring15 RecoEgamma/PhotonIdentification/data/PHYS14
+```
+
+
 ```
 cd $CMSSW_BASE/src/CATTools/CatProducer/prod
 ./submitCrabFromJSON.py $CMSSW_BASE/src/CATTools/CatAnalyzer/data/dataset/dataset.json v900
