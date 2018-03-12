@@ -10,7 +10,7 @@ Full sample information can be found in the google spreadsheet
 scram p -n cattools CMSSW CMSSW_7_6_3_patch2
 cd cattools/src
 cmsenv
-git cms-merge-topic vallot:cat76x
+git cms-merge-topic --ssh vallot:cat76x
 git clone https://github.com/vallot/CATTools.git
 cd CATTools
 git submodule init
