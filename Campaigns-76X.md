@@ -11,7 +11,7 @@ scram p -n cattools CMSSW CMSSW_7_6_3_patch2
 cd cattools/src
 cmsenv
 git cms-merge-topic --ssh vallot:cat76x
-git clone https://github.com/vallot/CATTools.git
+git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git submodule init
 git submodule update
