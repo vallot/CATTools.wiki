@@ -10,11 +10,30 @@ scram b -j 8
 cd CATTools/CatProducer/prod
 cmsRun PAT2CAT_cfg.py
 ```
+**Features**
+* same as V9_1 for now
+
+**Features**
+
+### V9_1
+```
+cmsrel CMSSW_9_4_5_cand1
+cd CMSSW_9_4_5_cand1/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git clone https://github.com/vallot/CATTools -b cat90x 
+scram b -j 8
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+```
 **For production**
 ```
-./submitCrab3.py -n cat90x_BleedingEdge -i sample.txt -s
+./submitCrab3.py -n cat90x_BleedingEdge -i mcsample.txt -s
 ```
-You need to put all your dataset names in sample.txt.
+You need to put all your dataset names in mcsample.txt.
 
 **Features**
 * add mva electron ID for 2017
+* add pileup reweight
+* turned on deep flavor
+* apply 2017 golden JSON for data
