@@ -20,6 +20,7 @@ cd CMSSW_9_4_5_cand1/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git clone https://github.com/vallot/CATTools 
+cd CATTools
 git checkout -b V9_1 V9_1
 scram b -j 8
 cd CATTools/CatProducer/prod
