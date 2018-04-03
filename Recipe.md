@@ -28,9 +28,10 @@ cmsRun PAT2CAT_cfg.py
 ```
 **For production**
 ```
-./submitCrab3.py -n cat90x_BleedingEdge -i mcsample.txt -s
+./submitCrab3.py -n cat90x_BleedingEdge -i mcsamples.txt -s
+./submitCrab3.py -n cat90x_BleedingEdge -i datasamples.txt -s
 ```
-You need to put all your dataset names in mcsample.txt.
+You need to put all your dataset names in mcsamples.txt and datasamples.txt. 
 
 **Features**
 * add mva electron ID for 2017
