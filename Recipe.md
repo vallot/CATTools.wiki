@@ -19,7 +19,8 @@ cmsrel CMSSW_9_4_5_cand1
 cd CMSSW_9_4_5_cand1/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
-git clone https://github.com/vallot/CATTools -b cat90x 
+git clone https://github.com/vallot/CATTools 
+git checkout -b V9_1 V9_1
 scram b -j 8
 cd CATTools/CatProducer/prod
 cmsRun PAT2CAT_cfg.py
