@@ -13,8 +13,6 @@ cmsRun PAT2CAT_cfg.py
 **Features**
 * same as V9_1 for now
 
-**Features**
-
 ### V9_1
 ```
 cmsrel CMSSW_9_4_5_cand1
