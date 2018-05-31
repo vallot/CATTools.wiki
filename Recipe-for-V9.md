@@ -1,3 +1,34 @@
+### V9_2
+Tag is not yet produced!
+```
+cmsrel CMSSW_9_4_6_patch1
+cd CMSSW_9_4_6_patch1/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git clone https://github.com/vallot/CATTools 
+cd CATTools
+git submodule init
+git submodule update
+
+git checkout -b V9_2 V9_2
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+```
+**For production**
+```
+./submitCrab3.py -n V9_1 -i mcsamples.txt -s
+./submitCrab3.py -n V9_1 -i datasamples.txt -s
+```
+You need to put all your dataset names in mcsamples.txt and datasamples.txt. 
+
+**Features**
+* DeepCSV available
+* Lepton SFs updated
+* Mar2018 ReReco and April2018 MC MinoAODv2
+* B tag SF updated
+
+
 ### V9_1
 ```
 cmsrel CMSSW_9_4_5_cand1
