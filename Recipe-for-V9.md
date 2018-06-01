@@ -1,5 +1,4 @@
 ### V9_2
-Tag is not yet produced!
 ```
 cmsrel CMSSW_9_4_6_patch1
 cd CMSSW_9_4_6_patch1/src
@@ -17,8 +16,8 @@ cmsRun PAT2CAT_cfg.py
 ```
 **For production**
 ```
-./submitCrab3.py -n V9_1 -i mcsamples.txt -s
-./submitCrab3.py -n V9_1 -i datasamples.txt -s
+./submitCrab3.py -n V9_2 -i mcsamples.txt -s
+./submitCrab3.py -n V9_2 -i datasamples.txt -s
 ```
 You need to put all your dataset names in mcsamples.txt and datasamples.txt. 
 
