@@ -11,7 +11,7 @@ git submodule update
 
 git checkout -b V9_2 V9_2
 scram b -j10
-cd CATTools/CatProducer/prod
+cd CatProducer/prod
 cmsRun PAT2CAT_cfg.py
 ```
 **For production**
