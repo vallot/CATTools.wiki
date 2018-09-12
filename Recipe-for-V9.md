@@ -5,12 +5,19 @@ cd CMSSW_9_4_9_cand2/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git-cms-addpkg CondFormats/JetMETObjects #for JES uncertainty
+git cms-merge-topic cms-met:METFixEE2017_949
 git clone https://github.com/vallot/CATTools 
 cd CATTools
+git checkout -b cat90x cat90x
 git submodule init
 git submodule update
 
-git checkout -b V9_2 V9_2
+## Production only - remove large files because of limitation in crab job file size
+rm -f CATTools/CatAnalyzer/data/KinReco_input.root
+rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
+rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
+rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
+
 scram b -j10
 cd CatProducer/prod
 cmsRun PAT2CAT_cfg.py
