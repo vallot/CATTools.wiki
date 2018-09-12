@@ -8,7 +8,7 @@ git-cms-addpkg CondFormats/JetMETObjects #for JES uncertainty
 git cms-merge-topic cms-met:METFixEE2017_949
 git clone https://github.com/vallot/CATTools 
 cd CATTools
-git checkout -b cat90x cat90x
+git checkout cat90x
 git submodule init
 git submodule update
 
