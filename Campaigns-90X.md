@@ -1,4 +1,4 @@
-90X Recipe is under construction, this is for initial testings.
+**This recipe is migrated to V9 recipe.**
 
 samples to process:
 https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=237113694
