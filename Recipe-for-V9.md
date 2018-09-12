@@ -1,3 +1,31 @@
+### V9_3 - This is under construction.
+```
+cmsrel CMSSW_9_4_9_cand2
+cd CMSSW_9_4_9_cand2/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git-cms-addpkg CondFormats/JetMETObjects #for JES uncertainty
+git clone https://github.com/vallot/CATTools 
+cd CATTools
+git submodule init
+git submodule update
+
+git checkout -b V9_2 V9_2
+scram b -j10
+cd CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+```
+**For production**
+```
+./submitCrab3.py -n V9_2 -i mcsamples.txt -s
+./submitCrab3.py -n V9_2 -i datasamples.txt -s
+```
+You need to put all your dataset names in mcsamples.txt and datasamples.txt.
+
+**Features**
+* MET preliminary recipe
+* lepton SF updated (both muon and electron)
+
 ### V9_2
 ```
 cmsrel CMSSW_9_4_6_patch1
