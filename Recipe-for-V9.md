@@ -4,8 +4,7 @@ cmsrel CMSSW_9_4_9_cand2
 cd CMSSW_9_4_9_cand2/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
-git-cms-addpkg CondFormats/JetMETObjects #for JES uncertainty
-git cms-merge-topic cms-met:METFixEE2017_949
+git cms-merge-topic cms-met:METFixEE2017_949_v2
 git clone https://github.com/vallot/CATTools 
 cd CATTools
 git checkout cat90x
@@ -30,7 +29,7 @@ cmsRun PAT2CAT_cfg.py
 You need to put all your dataset names in mcsamples.txt and datasamples.txt.
 
 **Features**
-* MET preliminary recipe
+* MET recipe
 * lepton SF updated (both muon and electron)
 
 ### V9_2
