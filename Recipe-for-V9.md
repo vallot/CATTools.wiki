@@ -6,7 +6,7 @@ cd CMSSW_9_4_9_cand2/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git cms-merge-topic cms-met:METFixEE2017_949_v2
-git clone https://github.com/vallot/CATTools 
+git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat90x
 git submodule init
