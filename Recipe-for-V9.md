@@ -61,23 +61,6 @@ You need to put all your dataset names in mcsamples.txt and datasamples.txt.
 * Mar2018 ReReco and April2018 MC MinoAODv2
 * B tag SF updated
 
-
-### V9_X_Bleeding_Edge
-
-```
-cmsrel CMSSW_9_4_5_cand1
-cd CMSSW_9_4_5_cand1/src
-cmsenv
-git cms-addpkg PhysicsTools/PatAlgos
-git clone https://github.com/vallot/CATTools -b cat90x 
-scram b -j 8
-cd CATTools/CatProducer/prod
-cmsRun PAT2CAT_cfg.py
-```
-**Features**
-* same as V9_1 for now
-
-
 ### V9_1
 ```
 cmsrel CMSSW_9_4_5_cand1
