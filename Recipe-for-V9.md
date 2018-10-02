@@ -29,10 +29,6 @@ cmsRun PAT2CAT_cfg.py
 ```
 You need to put all your dataset names in mcsamples.txt and datasamples.txt.
 
-**Features**
-* MET recipe
-* lepton SF updated (both muon and electron)
-
 ### V9_3
 
 ```
