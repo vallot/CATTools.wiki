@@ -28,6 +28,12 @@ cmsRun PAT2CAT_cfg.py
 ./submitCrab3.py -n V9_3 -i mcsamples.txt -s
 ./submitCrab3.py -n V9_3 -i datasamples.txt -s
 ```
+**Features**
+* New JEC/JER
+* Egamma VID v2 (for electron)
+* Muon selector
+* new_pmx samples with corrected PU shape
+
 You need to put all your dataset names in mcsamples.txt and datasamples.txt.
 
 ### V9_3
