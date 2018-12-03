@@ -6,12 +6,14 @@ cd CMSSW_9_4_12/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git cms-merge-topic guitargeek:EgammaID_9_4_X
-git cms-merge-topic cms-met:METFixEE2017_949_v2
+#git cms-merge-topic cms-met:METFixEE2017_949_v2
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat90x
 git submodule init
 git submodule update
+CommonTools/scripts
+git checkout master
 
 ## Production only - remove large files because of limitation in crab job file size
 rm -f CATTools/CatAnalyzer/data/KinReco_input.root
