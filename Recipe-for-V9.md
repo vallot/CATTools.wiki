@@ -5,8 +5,7 @@ cmsrel CMSSW_9_4_12
 cd CMSSW_9_4_12/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
-git cms-merge-topic guitargeek:EgammaID_9_4_12
-#git cms-merge-topic guitargeek:EgammaID_9_4_X
+git cms-merge-topic guitargeek:EgammaID_9_4_X
 #git cms-merge-topic cms-met:METFixEE2017_949_v2
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
