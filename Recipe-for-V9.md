@@ -1,4 +1,4 @@
-### V9_X_Bleeding_Edge - Work In Progress for V9_4
+### V9_X_Bleeding_Edge
 
 ```
 cmsrel CMSSW_9_4_12
@@ -9,6 +9,39 @@ git cms-merge-topic guitargeek:EgammaID_9_4_X
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat90x
+git submodule init
+git submodule update
+CommonTools/scripts
+git checkout master
+
+## Production only - remove large files because of limitation in crab job file size
+rm -f CATTools/CatAnalyzer/data/KinReco_input.root
+rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
+rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
+rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
+
+cd ..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+```
+**For production**
+```
+./submitCrab3.py -n V9_3 -i mcsamples.txt -s
+./submitCrab3.py -n V9_3 -i datasamples.txt -s
+```
+
+### V9_4
+
+```
+cmsrel CMSSW_9_4_12
+cd CMSSW_9_4_12/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git cms-merge-topic guitargeek:EgammaID_9_4_X
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git checkout -b V9_4 V9_4
 git submodule init
 git submodule update
 CommonTools/scripts
