@@ -20,8 +20,9 @@ rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
 rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
 rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 
+cd ..
 scram b -j10
-cd CatProducer/prod
+cd CATTools/CatProducer/prod
 cmsRun PAT2CAT_cfg.py
 ```
 **For production**
