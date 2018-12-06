@@ -11,19 +11,19 @@ cd CATTools
 git checkout cat90x
 git submodule init
 git submodule update
-CommonTools/scripts
+cd CommonTools/scripts
 git checkout master
+
+cd ../../..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
 
 ## Production only - remove large files because of limitation in crab job file size
 rm -f CATTools/CatAnalyzer/data/KinReco_input.root
 rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
 rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
 rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
-
-cd ..
-scram b -j10
-cd CATTools/CatProducer/prod
-cmsRun PAT2CAT_cfg.py
 ```
 **For production**
 ```
@@ -44,19 +44,19 @@ cd CATTools
 git checkout -b V9_4 V9_4
 git submodule init
 git submodule update
-CommonTools/scripts
+cd CommonTools/scripts
 git checkout master
+
+cd ../../..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
 
 ## Production only - remove large files because of limitation in crab job file size
 rm -f CATTools/CatAnalyzer/data/KinReco_input.root
 rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
 rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
 rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
-
-cd ..
-scram b -j10
-cd CATTools/CatProducer/prod
-cmsRun PAT2CAT_cfg.py
 ```
 **For production**
 ```
