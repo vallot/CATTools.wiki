@@ -31,6 +31,40 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ./submitCrab3.py -n V9_4 -i datasamples.txt -s
 ```
 
+### V9_5
+
+```
+cmsrel CMSSW_9_4_12
+cd CMSSW_9_4_12/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git cms-merge-topic cms-egamma:EgammaID_949
+git cms-merge-topic cms-egamma:EgammaPostRecoTools_940
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git checkout cat90x
+git submodule init
+git submodule update
+cd CommonTools/scripts
+git checkout master
+
+cd ../../..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+
+## Production only - remove large files because of limitation in crab job file size
+rm -f CATTools/CatAnalyzer/data/KinReco_input.root
+rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
+rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
+rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
+```
+**For production**
+```
+./submitCrab3.py -n V9_4 -i mcsamples.txt -s
+./submitCrab3.py -n V9_4 -i datasamples.txt -s
+```
+
 ### V9_4
 
 ```
