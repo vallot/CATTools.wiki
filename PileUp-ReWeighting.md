@@ -3,7 +3,7 @@ In lxplus or afs enabled server
 
     getJSONAndPuWeights.py -l Cert_314472-325175_13TeV_PromptReco_Collisions18_JSON.txt
 
-This will produce a 'pileup.py' file
+This will produce a 'pileupWeight.py' file
 
 In your analysis/ntupler cfg file, insert 
 
