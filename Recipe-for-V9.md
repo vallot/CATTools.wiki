@@ -65,6 +65,9 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ./submitCrab3.py -n V9_5 -i mcsamples.txt -s
 ./submitCrab3.py -n V9_5 -i datasamples.txt -s
 ```
+**Features**
+* New GT
+* Include cut based electron ID and update effective area
 
 ### V9_4
 
