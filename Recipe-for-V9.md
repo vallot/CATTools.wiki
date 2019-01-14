@@ -35,8 +35,8 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ### V9_5
 
 ```
-cmsrel CMSSW_9_4_12
-cd CMSSW_9_4_12/src
+scram project -n V9_5 CMSSW_9_4_12
+cd V9_5/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git cms-merge-topic cms-egamma:EgammaID_949
