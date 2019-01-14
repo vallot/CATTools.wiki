@@ -1,6 +1,7 @@
+First, update lumiJSON in ''CatProducer/python/catDefinitions_cfi.py''. Don't put '.txt'.
 In lxplus or afs enabled server
 
-    getPileUpData.py -l Cert_246908-260627_13TeV_PromptReco_Collisions15_25ns_JSON.txt
+    getJSONAndPuWeights.py -l Cert_314472-325175_13TeV_PromptReco_Collisions18_JSON.txt
 
 This will produce a 'pileup.py' file
 
