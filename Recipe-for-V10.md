@@ -26,6 +26,6 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ```
 **For production**
 ```
-./submitCrab3.py -n V9_4 -i mcsamples.txt -s
-./submitCrab3.py -n V9_4 -i datasamples.txt -s
+./submitCrab3.py -n V10_0 -i mcsamples.txt -s
+./submitCrab3.py -n V10_0 -i datasamples.txt -s
 ```
