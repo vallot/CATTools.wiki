@@ -2,7 +2,7 @@
 
 ```
 cmsrel CMSSW_10_4_0_patch1
-cd CMSSW_10_4_0_patch/src
+cd CMSSW_10_4_0_patch1/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git clone git@github.com:vallot/CATTools.git
