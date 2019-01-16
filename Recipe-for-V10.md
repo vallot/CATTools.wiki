@@ -1,8 +1,8 @@
 ### V10_X_Bleeding_Edge
 
 ```
-cmsrel CMSSW_10_4_0_patch1
-cd CMSSW_10_4_0_patch1/src
+cmsrel CMSSW_10_4_0_mdt3
+cd CMSSW_10_4_0_mdt3/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git clone git@github.com:vallot/CATTools.git
