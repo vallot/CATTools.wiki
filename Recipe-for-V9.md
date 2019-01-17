@@ -43,7 +43,7 @@ git cms-merge-topic cms-egamma:EgammaID_949
 git cms-merge-topic cms-egamma:EgammaPostRecoTools_940
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
-git checkout cat90x
+git checkout -b V9_5 V9_5
 git submodule init
 git submodule update
 cd CommonTools/scripts
