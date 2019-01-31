@@ -1,8 +1,8 @@
 ### V10_X_Bleeding_Edge
 
 ```
-cmsrel CMSSW_10_4_0_mdt3
-cd CMSSW_10_4_0_mdt3/src
+cmsrel CMSSW_10_4_0_mdt5
+cd CMSSW_10_4_0_mdt5/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git clone git@github.com:vallot/CATTools.git
@@ -17,12 +17,6 @@ cd ../../..
 scram b -j10
 cd CATTools/CatProducer/prod
 cmsRun PAT2CAT_cfg.py
-
-## Production only - remove large files because of limitation in crab job file size
-rm -f CATTools/CatAnalyzer/data/KinReco_input.root
-rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
-rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
-rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ```
 **For production**
 ```
