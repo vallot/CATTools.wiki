@@ -25,3 +25,4 @@ cmsRun PAT2CAT_cfg.py
 ./submitCrab3.py -n V10_0 -i mcsamples.txt -s
 ./submitCrab3.py -n V10_0 -i datasamples.txt -s
 ```
+Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
