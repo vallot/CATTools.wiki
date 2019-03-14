@@ -25,6 +25,9 @@ cmsRun PAT2CAT_cfg.py
 ```
 Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
 
+**Features**
+* Moriond19 recipe (SF, ID, JEC, JER)
+
 ### V10_0
 
 ```
