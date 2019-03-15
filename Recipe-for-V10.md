@@ -25,6 +25,33 @@ cmsRun PAT2CAT_cfg.py
 ```
 Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
 
+### V10_1
+
+```
+cmsrel CMSSW_10_2_12
+cd CMSSW_10_2_12/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git checkout cat10x
+git submodule init
+git submodule update
+cd CommonTools/scripts
+git checkout master
+
+cd ../../..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+```
+**For production**
+```
+./submitCrab3.py -n V10_1 -i mcsamples.txt -s
+./submitCrab3.py -n V10_1 -i datasamples.txt -s
+```
+Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
+
 **Features**
 * Moriond19 recipe (SF, ID, JEC, JER)
 
