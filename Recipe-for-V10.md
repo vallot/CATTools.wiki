@@ -28,8 +28,8 @@ Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
 ### V10_1
 
 ```
-cmsrel CMSSW_10_2_12
-cd CMSSW_10_2_12/src
+scram project -n V10_1 CMSSW_10_2_12
+cd V10_1/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git clone git@github.com:vallot/CATTools.git
