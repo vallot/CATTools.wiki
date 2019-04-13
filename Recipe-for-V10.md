@@ -1,8 +1,8 @@
 ### V10_X_Bleeding_Edge
 
 ```
-cmsrel CMSSW_10_2_12
-cd CMSSW_10_2_12/src
+cmsrel CMSSW_10_2_13_patch1
+cd CMSSW_10_2_13_patch1/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git clone git@github.com:vallot/CATTools.git
@@ -20,8 +20,8 @@ cmsRun PAT2CAT_cfg.py
 ```
 **For production**
 ```
-./submitCrab3.py -n V10_1 -i mcsamples.txt -s
-./submitCrab3.py -n V10_1 -i datasamples.txt -s
+./submitCrab3.py -n V10_2 -i mcsamples.txt -s
+./submitCrab3.py -n V10_2 -i datasamples.txt -s
 ```
 Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
 
