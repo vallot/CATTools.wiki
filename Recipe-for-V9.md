@@ -1,12 +1,10 @@
 ### V9_X_Bleeding_Edge
 
 ```
-cmsrel CMSSW_9_4_12
-cd CMSSW_9_4_12/src
+cmsrel CMSSW_9_4_13_patch4
+cd CMSSW_9_4_13_patch4/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
-git cms-merge-topic cms-egamma:EgammaID_949
-git cms-merge-topic cms-egamma:EgammaPostRecoTools_940
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat90x
@@ -28,8 +26,8 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ```
 **For production**
 ```
-./submitCrab3.py -n V9_5 -i mcsamples.txt -s
-./submitCrab3.py -n V9_5 -i datasamples.txt -s
+./submitCrab3.py -n V9_6 -i mcsamples.txt -s
+./submitCrab3.py -n V9_6 -i datasamples.txt -s
 ```
 
 ### V9_5
