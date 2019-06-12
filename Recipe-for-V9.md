@@ -6,6 +6,7 @@ cd CMSSW_9_4_13_patch4/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git cms-addpkg RecoMET/METFilters
+git cms-merge-topic cms-egamma:EgammaPostRecoTools
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat90x
