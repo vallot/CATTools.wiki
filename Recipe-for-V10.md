@@ -5,6 +5,7 @@ cmsrel CMSSW_10_2_13_patch1
 cd CMSSW_10_2_13_patch1/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
+git cms-addpkg RecoMET/METFilters
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat10x
