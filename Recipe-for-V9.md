@@ -32,6 +32,45 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ./submitCrab3.py -n V9_6 -i datasamples.txt -s
 ```
 
+### V9_6_Bleeding_Edge
+
+```
+scram project -n V9_6 CMSSW_9_4_13_patch4
+cd V9_6/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git cms-addpkg RecoMET/METFilters
+git cms-merge-topic cms-egamma:EgammaPostRecoTools
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git checkout cat90x
+git submodule init
+git submodule update
+cd CommonTools/scripts
+git checkout master
+
+cd ../../..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+
+## Production only - remove large files because of limitation in crab job file size
+rm -f CATTools/CatAnalyzer/data/KinReco_input.root
+rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
+rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
+rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
+```
+**For production**
+```
+./submitCrab3.py -n V9_6 -i mcsamples.txt -s
+./submitCrab3.py -n V9_6 -i datasamples.txt -s
+```
+**Features**
+* New b SF
+* New MET filters
+* Store all gen b jets in gentop
+* Electron scale&smearing as well as uncertainties
+
 ### V9_5
 
 ```
