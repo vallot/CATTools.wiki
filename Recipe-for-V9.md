@@ -35,7 +35,7 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ### V9_6
 
 ```
-scram project -n V9_6 CMSSW_9_4_13_patch4
+scram project -n V9_6 CMSSW_9_4_14
 cd V9_6/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
