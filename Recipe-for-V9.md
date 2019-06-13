@@ -32,7 +32,7 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ./submitCrab3.py -n V9_6 -i datasamples.txt -s
 ```
 
-### V9_6_Bleeding_Edge
+### V9_6
 
 ```
 scram project -n V9_6 CMSSW_9_4_13_patch4
