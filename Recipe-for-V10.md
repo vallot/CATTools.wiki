@@ -1,11 +1,19 @@
 ### V10_X_Bleeding_Edge
 
 ```
-cmsrel CMSSW_10_2_13_patch1
-cd CMSSW_10_2_13_patch1/src
+cmsrel CMSSW_10_2_15_patch2
+cd CMSSW_10_2_15_patch2/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git cms-addpkg RecoMET/METFilters
+git cms-merge-topic cms-egamma:EgammaPostRecoTools
+git cms-addpkg EgammaAnalysis/ElectronTools
+rm EgammaAnalysis/ElectronTools/data -rf
+git clone git@github.com:cms-egamma/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
+cd EgammaAnalysis/ElectronTools/data
+git checkout ScalesSmearing2018_Dev
+cd -
+git cms-merge-topic cms-egamma:EgammaPostRecoTools_dev
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat10x
