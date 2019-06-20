@@ -34,6 +34,42 @@ cmsRun PAT2CAT_cfg.py
 ```
 Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
 
+### V10_2
+
+```
+scram project -n V10_2 CMSSW_10_2_15_patch2
+cd V10_2/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git cms-addpkg RecoMET/METFilters
+git cms-merge-topic cms-egamma:EgammaPostRecoTools
+git cms-addpkg EgammaAnalysis/ElectronTools
+rm EgammaAnalysis/ElectronTools/data -rf
+git clone git@github.com:cms-egamma/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
+cd EgammaAnalysis/ElectronTools/data
+git checkout ScalesSmearing2018_Dev
+cd -
+git cms-merge-topic cms-egamma:EgammaPostRecoTools_dev
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git checkout cat10x
+git submodule init
+git submodule update
+cd CommonTools/scripts
+git checkout master
+
+cd ../../..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+```
+**For production**
+```
+./submitCrab3.py -n V10_2 -i mcsamples.txt -s
+./submitCrab3.py -n V10_2 -i datasamples.txt -s
+```
+Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
+
 ### V10_1
 
 ```
