@@ -47,7 +47,7 @@ git checkout cat90x
 git submodule init
 git submodule update
 cd CommonTools/scripts
-git checkout master
+git checkout 4257c82b63a2ac274199f3dc79c809409dc0ddfe
 
 cd ../../..
 scram b -j10
