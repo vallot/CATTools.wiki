@@ -1,19 +1,18 @@
 ### V10_X_Bleeding_Edge
 
 ```
-cmsrel CMSSW_10_2_15_patch2
-cd CMSSW_10_2_15_patch2/src
+cmsrel CMSSW_10_2_20
+cd CMSSW_10_2_20/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git cms-addpkg RecoMET/METFilters
-git cms-merge-topic cms-egamma:EgammaPostRecoTools
+git clone git@github.com:cms-egamma/EgammaPostRecoTools.git  EgammaUser/EgammaPostRecoTools
+cd  EgammaUser/EgammaPostRecoTools
+git checkout master
+cd -
 git cms-addpkg EgammaAnalysis/ElectronTools
 rm EgammaAnalysis/ElectronTools/data -rf
-git clone git@github.com:cms-egamma/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
-cd EgammaAnalysis/ElectronTools/data
-git checkout ScalesSmearing2018_Dev
-cd -
-git cms-merge-topic cms-egamma:EgammaPostRecoTools_dev
+git clone git@github.com:cms-data/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat10x
@@ -29,10 +28,46 @@ cmsRun PAT2CAT_cfg.py
 ```
 **For production**
 ```
-./submitCrab3.py -n V10_2 -i mcsamples.txt -s
-./submitCrab3.py -n V10_2 -i datasamples.txt -s
+./submitCrab3.py -n V10_3 -i mcsamples.txt -s
+./submitCrab3.py -n V10_3 -i datasamples.txt -s
 ```
 Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
+
+### V10_3
+
+```
+scram project -n V10_2 CMSSW_10_2_20
+cd V10_3/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git cms-addpkg RecoMET/METFilters
+git clone git@github.com:cms-egamma/EgammaPostRecoTools.git  EgammaUser/EgammaPostRecoTools
+cd  EgammaUser/EgammaPostRecoTools
+git checkout master
+cd -
+git cms-addpkg EgammaAnalysis/ElectronTools
+rm EgammaAnalysis/ElectronTools/data -rf
+git clone git@github.com:cms-data/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git checkout cat10x
+git submodule init
+git submodule update
+cd CommonTools/scripts
+git checkout master
+
+cd ../../..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+```
+**For production**
+```
+./submitCrab3.py -n V10_3 -i mcsamples.txt -s
+./submitCrab3.py -n V10_3 -i datasamples.txt -s
+```
+Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
+
 
 ### V10_2
 
