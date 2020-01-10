@@ -19,7 +19,9 @@ git checkout cat10x
 git submodule init
 git submodule update
 cd CommonTools/scripts
-git checkout master
+git remote add for_cat https://github.com/minerva1993/hep-tools.git
+git remote update
+git checkout -t for_cat/cat_stable
 
 cd ../../..
 scram b -j10
