@@ -5,7 +5,6 @@ cmsrel CMSSW_10_2_22
 cd CMSSW_10_2_22/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
-git cms-addpkg RecoMET/METFilters
 git clone git@github.com:cms-egamma/EgammaPostRecoTools.git  EgammaUser/EgammaPostRecoTools
 cd  EgammaUser/EgammaPostRecoTools
 git checkout master
@@ -15,7 +14,7 @@ rm EgammaAnalysis/ElectronTools/data -rf
 git clone git@github.com:cms-data/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
-git checkout cat10x
+git checkout ca81x
 git submodule init
 git submodule update
 cd CommonTools/scripts
@@ -41,7 +40,6 @@ scram project -n V8_1 CMSSW_10_2_22
 cd V8_1/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
-git cms-addpkg RecoMET/METFilters
 git clone git@github.com:cms-egamma/EgammaPostRecoTools.git  EgammaUser/EgammaPostRecoTools
 cd  EgammaUser/EgammaPostRecoTools
 git checkout master
@@ -51,7 +49,7 @@ rm EgammaAnalysis/ElectronTools/data -rf
 git clone git@github.com:cms-data/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
-git checkout cat10x
+git checkout cat81x
 git submodule init
 git submodule update
 cd CommonTools/scripts
