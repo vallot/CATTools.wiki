@@ -45,7 +45,7 @@ git cms-addpkg RecoMET/METFilters
 git cms-merge-topic cms-egamma:EgammaPostRecoTools
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
-git checkout cat90x
+git checkout -b V9_6 V9_6
 git submodule init
 git submodule update
 cd CommonTools/scripts
