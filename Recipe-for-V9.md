@@ -7,6 +7,9 @@ cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git cms-addpkg RecoMET/METFilters
 git cms-merge-topic cms-egamma:EgammaPostRecoTools
+git cms-addpkg RecoBTag/TensorFlow
+git cherry-pick 94ceae257f846998c357fcad408986cc8a039152
+
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
 git checkout cat90x
@@ -30,9 +33,54 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ```
 **For production**
 ```
+./submitCrab3.py -n V9_7 -i mcsamples.txt -s
+./submitCrab3.py -n V9_7 -i datasamples.txt -s
+```
+
+### V9_7 (WIP)
+
+```
+scram project -n V9_6 CMSSW_9_4_14
+cd V9_6/src
+cmsenv
+git cms-addpkg PhysicsTools/PatAlgos
+git cms-addpkg RecoMET/METFilters
+git cms-merge-topic cms-egamma:EgammaPostRecoTools
+git cms-addpkg RecoBTag/TensorFlow
+git cherry-pick 94ceae257f846998c357fcad408986cc8a039152
+
+git clone git@github.com:vallot/CATTools.git
+cd CATTools
+git checkout -b V9_7 V9_7
+git submodule init
+git submodule update
+cd CommonTools/scripts
+git remote add for_cat https://github.com/minerva1993/hep-tools.git
+git remote update
+git checkout -t for_cat/cat_stable
+
+cd ../../..
+scram b -j10
+cd CATTools/CatProducer/prod
+cmsRun PAT2CAT_cfg.py
+
+## Production only - remove large files because of limitation in crab job file size
+rm -f CATTools/CatAnalyzer/data/KinReco_input.root
+rm -f CATTools/CatAnalyzer/data/KoreaDesyKinRecoInput.root
+rm -f CATTools/CatAnalyzer/data/KoreaKinRecoInput_pseudo.root
+rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
+```
+**For production**
+```
 ./submitCrab3.py -n V9_6 -i mcsamples.txt -s
 ./submitCrab3.py -n V9_6 -i datasamples.txt -s
 ```
+**Features**
+* New b SF
+* New MET filters
+* Store all gen b jets in gentop
+* Electron scale&smearing as well as uncertainties
+
 
 ### V9_6
 
