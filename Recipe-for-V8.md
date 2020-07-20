@@ -32,6 +32,11 @@ cmsRun PAT2CAT_cfg.py
 ./submitCrab3.py -n V8_1 -i mcsamples.txt -s
 ./submitCrab3.py -n V8_1 -i datasamples.txt -s
 ```
+**Features**
+
+* GenTop Modifications
+  * Variables for addbjets with selections (addbJets20Had) are added.
+  * All additional b jet candidates are saved and you can access them by addbJets().
 
 ### V8_1
 
