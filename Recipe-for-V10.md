@@ -45,7 +45,7 @@ Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
 ### V10_3
 
 ```
-scram project -n V10_2 CMSSW_10_2_20
+scram project -n V10_3 CMSSW_10_2_20
 cd V10_3/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
