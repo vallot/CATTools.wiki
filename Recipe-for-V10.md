@@ -59,7 +59,7 @@ rm EgammaAnalysis/ElectronTools/data -rf
 git clone git@github.com:cms-data/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
-git checkout cat10x
+git checkout -b V10_3 V10_3
 git submodule init
 git submodule update
 cd CommonTools/scripts
@@ -98,7 +98,7 @@ cd -
 git cms-merge-topic cms-egamma:EgammaPostRecoTools_dev
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
-git checkout cat10x
+git checkout -b V10_2 V10_2
 git submodule init
 git submodule update
 cd CommonTools/scripts
