@@ -36,6 +36,12 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ./submitCrab3.py -n V9_7 -i mcsamples.txt -s
 ./submitCrab3.py -n V9_7 -i datasamples.txt -s
 ```
+**Features**
+
+* GenTop Modifications
+  * Variables for addbjets with selections (addbJets20Had) are added.
+  * All additional b jet candidates are saved and you can access them by addbJets().
+
 
 ### V9_7 (WIP)
 
