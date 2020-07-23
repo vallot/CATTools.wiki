@@ -78,14 +78,13 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ```
 **For production**
 ```
-./submitCrab3.py -n V9_6 -i mcsamples.txt -s
-./submitCrab3.py -n V9_6 -i datasamples.txt -s
+./submitCrab3.py -n V9_7 -i mcsamples.txt -s
+./submitCrab3.py -n V9_7 -i datasamples.txt -s
 ```
 **Features**
-* New b SF
-* New MET filters
-* Store all gen b jets in gentop
-* Electron scale&smearing as well as uncertainties
+* GenTop Modifications
+  * Variables for addbjets with selections (addbJets20Had) are added.
+  * All additional b jet candidates are saved and you can access them by addbJets().
 
 
 ### V9_6
