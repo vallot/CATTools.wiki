@@ -43,10 +43,10 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
   * All additional b jet candidates are saved and you can access them by addbJets().
 
 
-### V9_7 (WIP)
+### V9_7
 
 ```
-scram project -n V9_6 CMSSW_9_4_14
+scram project -n V9_7 CMSSW_9_4_14
 cd V9_6/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
