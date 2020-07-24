@@ -1,6 +1,7 @@
 ### V9_X_Bleeding_Edge
 
 ```
+export SCRAM_ARCH=slc6_amd64_gcc630
 cmsrel CMSSW_9_4_14
 cd CMSSW_9_4_14/src
 cmsenv
@@ -46,6 +47,7 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ### V9_7
 
 ```
+export SCRAM_ARCH=slc6_amd64_gcc630
 scram project -n V9_7 CMSSW_9_4_14
 cd V9_6/src
 cmsenv
@@ -90,6 +92,7 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ### V9_6
 
 ```
+export SCRAM_ARCH=slc6_amd64_gcc630
 scram project -n V9_6 CMSSW_9_4_14
 cd V9_6/src
 cmsenv
