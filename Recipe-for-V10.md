@@ -1,6 +1,7 @@
 ### V10_X_Bleeding_Edge
 
 ```
+export SCRAM_ARCH=slc6_amd64_gcc700
 cmsrel CMSSW_10_2_20
 cd CMSSW_10_2_20/src
 cmsenv
@@ -45,6 +46,7 @@ Don't forget to apply different GT for RunA~C (ReReco) and RunD (PromptReco).
 ### V10_3
 
 ```
+export SCRAM_ARCH=slc6_amd64_gcc700
 scram project -n V10_3 CMSSW_10_2_20
 cd V10_3/src
 cmsenv
