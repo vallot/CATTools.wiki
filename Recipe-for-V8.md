@@ -1,6 +1,7 @@
 ### V8_X_Bleeding_Edge
 
 ```
+export SCRAM_ARCH=slc6_amd64_gcc700
 cmsrel CMSSW_10_2_22
 cd CMSSW_10_2_22/src
 cmsenv
@@ -42,6 +43,7 @@ cmsRun PAT2CAT_cfg.py
 ### V8_1
 
 ```
+export SCRAM_ARCH=slc6_amd64_gcc700
 scram project -n V8_1 CMSSW_10_2_22
 cd V8_1/src
 cmsenv
