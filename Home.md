@@ -1,6 +1,7 @@
 Welcome to the CATTools wiki!
 
 CATTools is an analysis framework for the CMS experiment.
+* Sample information: [Spreadsheets](https://docs.google.com/spreadsheets/d/1rWM3AlFKO8IJVaeoQkWZYWwSvicQ1QCXYSzH74QyZqE/edit#gid=714231089)
 
 * For the new sample production [CatProduction](https://github.com/vallot/CATTools/wiki/CatProduction)
   * Summary of production campaigns [80X](https://github.com/vallot/CATTools/wiki/Campaigns-80X) [76X](https://github.com/vallot/CATTools/wiki/Campaigns-76X) [74X](https://github.com/vallot/CATTools/wiki/Campaigns-74X)
