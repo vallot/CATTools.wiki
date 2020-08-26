@@ -15,7 +15,7 @@ rm EgammaAnalysis/ElectronTools/data -rf
 git clone git@github.com:cms-data/EgammaAnalysis-ElectronTools.git EgammaAnalysis/ElectronTools/data
 git clone git@github.com:vallot/CATTools.git
 cd CATTools
-git checkout ca81x
+git checkout cat81x
 git submodule init
 git submodule update
 cd CommonTools/scripts
