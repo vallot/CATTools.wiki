@@ -1,3 +1,5 @@
+* Remark for CC7 users: use 'SCRAM_ARCH=slc7_amd64_gcc700' and 'CMSSW_10_2_20_UL' for analysis. (link) But not validated for cattuple production.
+
 ### V8_X_Bleeding_Edge
 
 ```
