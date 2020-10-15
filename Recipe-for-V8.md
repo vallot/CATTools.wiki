@@ -1,4 +1,6 @@
-* Remark for CC7 users: use 'SCRAM_ARCH=slc7_amd64_gcc700' and 'CMSSW_10_2_20_UL' for analysis. (link) But not validated for cattuple production.
+* Remark for CC7 users
+  * Use singularity from cvmfs (/cvmfs/cms.cern.ch/common/cmssw-slc6), and follow recipe
+  * Or, use 'SCRAM_ARCH=slc7_amd64_gcc700' and 'CMSSW_10_2_20_UL' for analysis. ([link](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookWhichRelease)) But not validated for cattuple production.
 
 ### V8_X_Bleeding_Edge
 
