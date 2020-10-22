@@ -53,7 +53,7 @@ rm -f CATTools/CatAnalyzer/data/desyKinRecoInput.root
 ```
 export SCRAM_ARCH=slc6_amd64_gcc630
 scram project -n V9_7 CMSSW_9_4_14
-cd V9_6/src
+cd V9_7/src
 cmsenv
 git cms-addpkg PhysicsTools/PatAlgos
 git cms-addpkg RecoMET/METFilters
